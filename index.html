@@ -3,23 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BlackSea Labs</title>
-<meta name="description" content="BlackSea Labs — engineering software. Website coming soon.">
+<title>BlackSea Labs — engineering software</title>
+<meta name="description" content="BlackSea Labs makes engineering software: OHTL Design Studio, Strata 2D, Perfect Structure and BlackSea ReBar LISP.">
 <style>
-  html,body{height:100%;margin:0}
-  body{display:flex;align-items:center;justify-content:center;background:#fff;color:#1f3c8a;
-       font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
-  main{padding:24px;max-width:640px;width:100%}
-  img{width:100%;max-width:520px;height:auto}
-  p{margin:28px 0 0;font-size:18px;color:#333}
-  a{color:#1f3c8a}
+  :root{--blue:#1f3c8a;--gold:#a8834a;--ink:#222;--muted:#5b6170;--line:#e3e6ee}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+  header{text-align:center;padding:56px 24px 24px}
+  header img{width:100%;max-width:460px;height:auto}
+  header p{margin:20px auto 0;max-width:560px;font-size:18px;color:var(--muted)}
+  main{max-width:860px;margin:0 auto;padding:16px 24px 40px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  @media (max-width:640px){main{grid-template-columns:1fr}}
+  .card{border:1px solid var(--line);border-radius:12px;padding:22px 22px 20px;display:flex;flex-direction:column}
+  .card h2{margin:0 0 4px;font-size:20px;color:var(--blue)}
+  .card .for{margin:0 0 10px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .card p{margin:0 0 16px;font-size:15px}
+  .status{margin-top:auto;font-size:14px;color:var(--muted)}
+  .status a{color:var(--blue);font-weight:600;text-decoration:none;margin-right:14px}
+  .status a:hover{text-decoration:underline}
+  footer{border-top:1px solid var(--line);text-align:center;padding:24px;font-size:14px;color:var(--muted)}
+  footer a{color:var(--blue)}
 </style>
 </head>
 <body>
-<main>
+<header>
   <img src="logo.png" alt="BlackSea Labs — The impeccable for the exceptional" width="1200" height="325">
-  <p>Engineering software. Our website is coming soon.</p>
-  <p>Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a></p>
+  <p>Engineering software for structural, geotechnical and transmission-line design.</p>
+</header>
+<main>
+  <section class="card">
+    <h2>OHTL Design Studio</h2>
+    <div class="for">Transmission lines · Windows</div>
+    <p>Overhead transmission line and lattice tower design that shows its working: IEC&nbsp;60826:2017 loading, EN&nbsp;50341-1:2001 Annex&nbsp;J member and connection checks.</p>
+    <div class="status">Coming soon</div>
+  </section>
+  <section class="card">
+    <h2>Strata 2D</h2>
+    <div class="for">Geotechnical · Windows</div>
+    <p>A 2D geotechnical finite-element application. Draw the ground, the structures and the construction sequence, and get an answer you can check.</p>
+    <div class="status">Coming soon</div>
+  </section>
+  <section class="card">
+    <h2>Perfect Structure</h2>
+    <div class="for">Structural · iOS and Android</div>
+    <p>Structural member design on your phone: reinforced concrete beams and columns and composite columns, with PDF reports and DXF member drawings.</p>
+    <div class="status"><a href="https://apps.apple.com/app/id1581860758">App Store</a><a href="https://play.google.com/store/apps/details?id=com.app.pe.perfectengineer">Google Play</a></div>
+  </section>
+  <section class="card">
+    <h2>BlackSea ReBar LISP</h2>
+    <div class="for">Reinforcement detailing · GStarCAD</div>
+    <p>Reinforcement detailing in GStarCAD to GOST practice: beams, columns, walls and slabs, slab bars from a LIRA reinforcement map, and the bar schedules read back from the drawing.</p>
+    <div class="status">Free technical preview coming soon</div>
+  </section>
 </main>
+<footer>Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a></footer>
 </body>
 </html>
