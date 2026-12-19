@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for the Perfect Structure application and website.">
+    <title>Privacy Policy | Perfect Structure</title>
+    <link rel="canonical" href="https://blacksealabs.app/perfect-structure/privacy-policy/">
+    <link rel="icon" type="image/png" href="../img/icon-32.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/6.6.6/css/flag-icons.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --background: #0d0f12;
+            --surface: #161a20;
+            --surface-light: #1d232b;
+            --border: rgba(135, 174, 216, 0.18);
+            --text: #f4f7fb;
+            --muted: #a9b3bf;
+            --accent: #1687ff;
+            --accent-light: #62b0ff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            min-width: 320px;
+            background:
+                radial-gradient(circle at 85% 8%, rgba(0, 123, 255, 0.18), transparent 28rem),
+                var(--background);
+            color: var(--text);
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--accent-light);
+        }
+
+        a:hover,
+        a:focus-visible {
+            color: #fff;
+        }
+
+        .site-nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 70px;
+            padding: 10px clamp(20px, 5vw, 72px);
+            background: rgba(5, 7, 10, 0.86);
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(14px);
+        }
+
+        .site-nav img {
+            display: block;
+            width: 150px;
+            height: 50px;
+            object-fit: contain;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .language-selector {
+            position: relative;
+        }
+
+        .selected-language {
+            display: grid;
+            place-items: center;
+            width: 42px;
+            height: 42px;
+            padding: 0;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(98, 176, 255, 0.35);
+            border-radius: 7px;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        .selected-language:hover,
+        .selected-language:focus-visible {
+            background: rgba(22, 135, 255, 0.18);
+            border-color: var(--accent);
+        }
+
+        .selected-language .fi,
+        .language-dropdown .fi {
+            width: 24px;
+            height: 18px;
+            border-radius: 2px;
+            box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.15);
+        }
+
+        .language-dropdown {
+            position: absolute;
+            top: calc(100% + 10px);
+            right: 0;
+            display: grid;
+            grid-template-columns: repeat(2, 42px);
+            gap: 4px;
+            margin: 0;
+            padding: 8px;
+            background: #11161c;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+            list-style: none;
+        }
+
+        .language-dropdown[hidden] {
+            display: none;
+        }
+
+        .language-dropdown button {
+            display: grid;
+            place-items: center;
+            width: 42px;
+            height: 36px;
+            padding: 0;
+            background: transparent;
+            border: 0;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .language-dropdown button:hover,
+        .language-dropdown button:focus-visible,
+        .language-dropdown button[aria-current="true"] {
+            background: rgba(22, 135, 255, 0.22);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 14px;
+            border: 1px solid rgba(98, 176, 255, 0.35);
+            border-radius: 7px;
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            transition: background-color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .back-link:hover,
+        .back-link:focus-visible {
+            background: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .hero {
+            padding: clamp(70px, 10vw, 130px) 20px clamp(42px, 7vw, 82px);
+            text-align: center;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--accent-light);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2.35rem, 6vw, 4.6rem);
+            line-height: 1.05;
+            letter-spacing: -0.04em;
+        }
+
+        .updated {
+            margin: 22px 0 0;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .policy-layout {
+            display: grid;
+            grid-template-columns: minmax(180px, 240px) minmax(0, 760px);
+            gap: clamp(30px, 5vw, 72px);
+            width: min(1120px, calc(100% - 40px));
+            margin: 0 auto 90px;
+            align-items: start;
+        }
+
+        .contents {
+            position: sticky;
+            top: 96px;
+            padding: 22px;
+            background: rgba(22, 26, 32, 0.82);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+
+        .contents strong {
+            display: block;
+            margin-bottom: 12px;
+            font-size: 13px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .contents a {
+            display: block;
+            padding: 7px 0;
+            color: var(--muted);
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .contents a:hover,
+        .contents a:focus-visible {
+            color: var(--accent-light);
+        }
+
+        .policy-card {
+            overflow: hidden;
+            background: linear-gradient(145deg, rgba(29, 35, 43, 0.96), rgba(18, 22, 28, 0.96));
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+        }
+
+        .intro {
+            margin: 0;
+            padding: clamp(26px, 5vw, 46px);
+            background: rgba(0, 123, 255, 0.09);
+            border-bottom: 1px solid var(--border);
+            color: #dbe6f2;
+            font-size: 18px;
+        }
+
+        .policy-section {
+            padding: 34px clamp(26px, 5vw, 46px);
+            scroll-margin-top: 100px;
+        }
+
+        .policy-section + .policy-section {
+            border-top: 1px solid var(--border);
+        }
+
+        .policy-section h2 {
+            margin: 0 0 14px;
+            font-size: clamp(1.35rem, 3vw, 1.75rem);
+            line-height: 1.25;
+        }
+
+        .policy-section p {
+            margin: 0 0 14px;
+            color: #c7d0da;
+        }
+
+        .policy-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .policy-section ul {
+            margin: 14px 0 0;
+            padding-left: 22px;
+            color: #c7d0da;
+        }
+
+        .policy-section li + li {
+            margin-top: 10px;
+        }
+
+        .policy-section strong {
+            color: var(--text);
+        }
+
+        .contact-box {
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(0, 123, 255, 0.09);
+            border-left: 3px solid var(--accent);
+            border-radius: 4px 10px 10px 4px;
+        }
+
+        footer {
+            padding: 28px 20px;
+            background: #080a0d;
+            border-top: 1px solid var(--border);
+            color: #88929d;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #c7d8ee;
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .site-nav {
+                padding-inline: 18px;
+            }
+
+            .site-nav img {
+                width: 128px;
+            }
+
+            .back-link {
+                padding-inline: 11px;
+                font-size: 12px;
+            }
+
+            .nav-actions {
+                gap: 8px;
+            }
+
+            .selected-language {
+                width: 38px;
+                height: 38px;
+            }
+
+            .policy-layout {
+                display: block;
+                width: min(100% - 28px, 760px);
+                margin-bottom: 54px;
+            }
+
+            .contents {
+                position: static;
+                margin-bottom: 20px;
+            }
+
+            .contents a {
+                display: inline-block;
+                margin-right: 16px;
+            }
+
+            .policy-section {
+                padding-block: 28px;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .back-label {
+                display: none;
+            }
+
+            .back-link {
+                width: 38px;
+                height: 38px;
+                justify-content: center;
+                padding: 0;
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../" aria-label="Perfect Structure homepage">
+            <img src="../img/icon-192.png" alt="Perfect Structure">
+        </a>
+        <div class="nav-actions">
+            <div class="language-selector">
+                <button class="selected-language" type="button" aria-label="Choose language" aria-expanded="false">
+                    <span class="fi fi-gb" aria-hidden="true"></span>
+                </button>
+                <ul class="language-dropdown" aria-label="Languages" hidden>
+                    <li><button type="button" data-lang="en" aria-label="English"><span class="fi fi-gb" aria-hidden="true"></span></button></li>
+                    <li><button type="button" data-lang="de" aria-label="Deutsch"><span class="fi fi-de" aria-hidden="true"></span></button></li>
+                    <li><button type="button" data-lang="es" aria-label="Español"><span class="fi fi-es" aria-hidden="true"></span></button></li>
+                    <li><button type="button" data-lang="fr" aria-label="Français"><span class="fi fi-fr" aria-hidden="true"></span></button></li>
+                    <li><button type="button" data-lang="it" aria-label="Italiano"><span class="fi fi-it" aria-hidden="true"></span></button></li>
+                    <li><button type="button" data-lang="pt" aria-label="Português"><span class="fi fi-pt" aria-hidden="true"></span></button></li>
+                    <li><button type="button" data-lang="ru" aria-label="Русский"><span class="fi fi-ru" aria-hidden="true"></span></button></li>
+                    <li><button type="button" data-lang="tr" aria-label="Türkçe"><span class="fi fi-tr" aria-hidden="true"></span></button></li>
+                </ul>
+            </div>
+            <a class="back-link" id="back-link" href="../" aria-label="Back to homepage"><span aria-hidden="true">&#8592;</span> <span class="back-label">BACK TO HOMEPAGE</span></a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p class="eyebrow">BlackSea Labs</p>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p class="updated" id="updated">Last updated: September 1, 2026</p>
+    </header>
+
+    <main class="policy-layout">
+        <aside class="contents" aria-label="Policy contents">
+            <strong id="toc-title">On this page</strong>
+            <a href="#scope" id="nav-scope">Scope</a>
+            <a href="#information" id="nav-information">Information</a>
+            <a href="#use" id="nav-use">How we use it</a>
+            <a href="#sharing" id="nav-sharing">Sharing</a>
+            <a href="#retention" id="nav-retention">Retention</a>
+            <a href="#choices" id="nav-choices">Your choices</a>
+            <a href="#children" id="nav-children">Children</a>
+            <a href="#changes" id="nav-changes">Changes</a>
+            <a href="#contact" id="nav-contact">Contact</a>
+        </aside>
+
+        <article class="policy-card">
+            <p class="intro" id="intro">This Privacy Policy explains how BlackSea Labs handles information when you use the Perfect Structure application, visit this website, or follow links to third-party services.</p>
+
+            <section class="policy-section" id="scope">
+                <h2 id="scope-title">1. Scope</h2>
+                <p id="scope-text">This policy applies to the Perfect Structure mobile application for Android and iOS and to the Perfect Structure website operated by BlackSea Labs. Third-party platforms and websites, including Google Play, the Apple App Store, Google AdMob and YouTube, have their own privacy practices and are not controlled by this policy.</p>
+            </section>
+
+            <section class="policy-section" id="information">
+                <h2 id="information-title">2. Information we process</h2>
+                <ul id="information-list"></ul>
+            </section>
+
+            <section class="policy-section" id="use">
+                <h2 id="use-title">3. How we use information</h2>
+                <p id="use-text">We use information only as reasonably necessary to provide and maintain Perfect Structure, display and measure advertising in the free version, verify in-app purchases, remember website preferences, protect the service, troubleshoot issues, respond to support requests, and meet legal obligations.</p>
+            </section>
+
+            <section class="policy-section" id="sharing">
+                <h2 id="sharing-title">4. Sharing and third-party services</h2>
+                <p id="sharing-text-1">BlackSea Labs does not sell your personal information. We may rely on service providers for website hosting and content delivery, subject to appropriate safeguards, or disclose information when required by law or necessary to protect rights and safety.</p>
+                <p id="sharing-text-2">The app uses Google AdMob to display advertising. Google acts as an independent controller for the data described under "Advertising" above; see Google's Privacy Policy (policies.google.com/privacy) and Google's advertising technologies page (policies.google.com/technologies/ads) for details.</p>
+                <p id="sharing-text-3">In-app purchases are processed by Google Play Billing or Apple In-App Purchase under their respective privacy policies.</p>
+                <p id="sharing-text-4">The website links to the Apple App Store and Google Play. The introduction video is loaded from YouTube only when you choose to play it. These services may receive technical information such as your IP address and apply their own privacy policies.</p>
+            </section>
+
+            <section class="policy-section" id="retention">
+                <h2 id="retention-title">5. Data retention and security</h2>
+                <p id="retention-text">We retain personal information only for as long as needed for the purposes described above or as required by law. Saved calculations remain on your device until you delete them or uninstall the app. Language preferences remain in your browser until you clear them. Advertising data is retained by Google under its own policies. We use reasonable administrative and technical measures to protect information, but no method of storage or transmission is completely secure.</p>
+            </section>
+
+            <section class="policy-section" id="choices">
+                <h2 id="choices-title">6. Your choices and rights</h2>
+                <ul id="choices-list"></ul>
+            </section>
+
+            <section class="policy-section" id="children">
+                <h2 id="children-title">7. Children</h2>
+                <p id="children-text">Perfect Structure is a professional engineering tool and is not directed at children under 13, or the equivalent minimum age in your jurisdiction. We do not knowingly collect personal information from children.</p>
+            </section>
+
+            <section class="policy-section" id="changes">
+                <h2 id="changes-title">8. Changes to this policy</h2>
+                <p id="changes-text">We may update this policy to reflect changes to Perfect Structure, our practices, or applicable requirements. We will publish the revised version on this page and change the Last updated date above.</p>
+            </section>
+
+            <section class="policy-section" id="contact">
+                <h2 id="contact-title">9. Contact us</h2>
+                <p id="contact-text">For privacy questions or requests, contact BlackSea Labs through the developer support details shown on Perfect Structure's official store listing.</p>
+                <div class="contact-box">
+                    <strong>BlackSea Labs — Perfect Structure</strong><br>
+                    <a id="app-store-link" href="https://apps.apple.com/ru/app/perfect-structure/id1581860758?l=en" target="_blank" rel="noopener noreferrer">Apple App Store listing</a>
+                    &nbsp;·&nbsp;
+                    <a id="play-store-link" href="https://play.google.com/store/apps/details?id=com.app.pe.perfectengineer" target="_blank" rel="noopener noreferrer">Google Play listing</a>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <a href="../">Perfect Structure</a> &nbsp;|&nbsp; &copy; 2017 BlackSea Labs
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                pageTitle: "Privacy Policy", back: "BACK TO HOMEPAGE", updated: "Last updated: September 1, 2026", tocTitle: "On this page",
+                nav: ["Scope", "Information", "How we use it", "Sharing", "Retention", "Your choices", "Children", "Changes", "Contact"],
+                intro: "This Privacy Policy explains how BlackSea Labs handles information when you use the Perfect Structure application, visit this website, or follow links to third-party services.",
+                scopeTitle: "1. Scope", scopeText: "This policy applies to the Perfect Structure mobile application for Android and iOS and to the Perfect Structure website operated by BlackSea Labs. Third-party platforms and websites, including Google Play, the Apple App Store, Google AdMob and YouTube, have their own privacy practices and are not controlled by this policy.",
+                informationTitle: "2. Information we process",
+                informationItems: [
+                    ["Application data.", "Perfect Structure processes engineering inputs and calculation results entirely on your device. Calculations you save are stored only in the app's local storage on your phone or tablet and are removed when the app is uninstalled. Files you export (PDF, CSV or DXF) are written to the location you choose and shared only through the sharing options you select. Neither the app nor this website transmits your project inputs or results to us."],
+                    ["No accounts.", "The app does not require an account, login, name or e-mail address, and does not request access to your location, contacts, camera, microphone or photos."],
+                    ["Advertising.", "The free version of the app shows advertisements served by Google AdMob. To serve and measure ads, Google's SDK may process your device's advertising identifier (Android Advertising ID or Apple IDFA), IP address, device type and operating system version, app version, and your interactions with the ads. This processing is governed by Google's Privacy Policy. Purchasing the paid unlock removes advertisements and the advertising SDK no longer requests ads."],
+                    ["In-app purchase.", "The paid unlock is a one-time, non-consumable purchase processed entirely by Google Play or the Apple App Store. We receive confirmation that a purchase is valid; we do not receive your name, payment card number or billing address. Restoring a purchase on a new device uses the store's own restore mechanism, and refunds are handled by the store under its terms."],
+                    ["Website preferences.", "This website stores your selected language in your browser's local storage so it can remember your preference on later visits."],
+                    ["Technical data.", "Our hosting infrastructure may temporarily process an IP address, browser and device details, requested pages, and timestamps to deliver the website, maintain security, and diagnose errors."],
+                    ["Information you choose to provide.", "If you contact BlackSea Labs through an app-store support channel, we process the information in your message and the contact details you provide so we can respond."]
+                ],
+                useTitle: "3. How we use information", useText: "We use information only as reasonably necessary to provide and maintain Perfect Structure, display and measure advertising in the free version, verify in-app purchases, remember website preferences, protect the service, troubleshoot issues, respond to support requests, and meet legal obligations.",
+                sharingTitle: "4. Sharing and third-party services", sharingText1: "BlackSea Labs does not sell your personal information. We may rely on service providers for website hosting and content delivery, subject to appropriate safeguards, or disclose information when required by law or necessary to protect rights and safety.", sharingText2: "The app uses Google AdMob to display advertising. Google acts as an independent controller for the data described under \"Advertising\" above; see Google's Privacy Policy (policies.google.com/privacy) and Google's advertising technologies page (policies.google.com/technologies/ads) for details.", sharingText3: "In-app purchases are processed by Google Play Billing or Apple In-App Purchase under their respective privacy policies.", sharingText4: "The website links to the Apple App Store and Google Play. The introduction video is loaded from YouTube only when you choose to play it. These services may receive technical information such as your IP address and apply their own privacy policies.",
+                retentionTitle: "5. Data retention and security", retentionText: "We retain personal information only for as long as needed for the purposes described above or as required by law. Saved calculations remain on your device until you delete them or uninstall the app. Language preferences remain in your browser until you clear them. Advertising data is retained by Google under its own policies. We use reasonable administrative and technical measures to protect information, but no method of storage or transmission is completely secure.",
+                choicesTitle: "6. Your choices and rights",
+                choicesItems: [
+                    ["Advertising consent.", "If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent before requesting any advertisement. You may consent, decline, or manage options per purpose, and you can change your choice at any time from the app's menu under \"Ad privacy options\"."],
+                    ["App Tracking Transparency (iOS).", "On iOS, the app asks for permission to track through Apple's prompt. Declining does not remove advertisements; it stops personalised advertising."],
+                    ["Device settings.", "On any device you can reset or delete your advertising identifier and opt out of personalised advertising: Android — Settings, Google, Ads; iOS — Settings, Privacy & Security, Tracking and Apple Advertising."],
+                    ["Website preference.", "You can clear the website's saved language preference through your browser settings."],
+                    ["Your rights.", "Depending on where you live, you may have rights to request access, correction, deletion, restriction, or a copy of personal information associated with a support request, and to object to or withdraw consent for certain processing. Because the app holds no personal data of yours on our systems, requests concerning advertising data should be directed to Google using the controls above. Requests may be subject to identity verification and legal limitations. You may also have the right to lodge a complaint with your local data-protection authority."]
+                ],
+                childrenTitle: "7. Children", childrenText: "Perfect Structure is a professional engineering tool and is not directed at children under 13, or the equivalent minimum age in your jurisdiction. We do not knowingly collect personal information from children.",
+                changesTitle: "8. Changes to this policy", changesText: "We may update this policy to reflect changes to Perfect Structure, our practices, or applicable requirements. We will publish the revised version on this page and change the Last updated date above.",
+                contactTitle: "9. Contact us", contactText: "For privacy questions or requests, contact BlackSea Labs through the developer support details shown on Perfect Structure's official store listing.", appStore: "Apple App Store listing", playStore: "Google Play listing"
+            },
+            de: {
+                pageTitle: "Datenschutzerklärung", back: "ZUR STARTSEITE", updated: "Zuletzt aktualisiert: 1. September 2026", tocTitle: "Auf dieser Seite",
+                nav: ["Geltungsbereich", "Informationen", "Verwendung", "Weitergabe", "Speicherung", "Ihre Wahlmöglichkeiten", "Kinder", "Änderungen", "Kontakt"],
+                intro: "Diese Datenschutzerklärung erläutert, wie BlackSea Labs Informationen verarbeitet, wenn Sie die Perfect Structure App oder diese Website nutzen beziehungsweise Links zu Drittanbietern folgen.",
+                scopeTitle: "1. Geltungsbereich", scopeText: "Diese Erklärung gilt für die mobile Perfect Structure App für Android und iOS sowie die von BlackSea Labs betriebene Perfect Structure Website. Plattformen und Websites Dritter, einschließlich Google Play, Apple App Store, Google AdMob und YouTube, haben eigene Datenschutzpraktiken, die nicht von dieser Erklärung erfasst werden.",
+                informationTitle: "2. Von uns verarbeitete Informationen",
+                informationItems: [
+                    ["App-Daten.", "Perfect Structure verarbeitet technische Eingaben und Berechnungsergebnisse vollständig auf Ihrem Gerät. Gespeicherte Berechnungen werden nur im lokalen Speicher der App auf Ihrem Telefon oder Tablet aufbewahrt und bei der Deinstallation der App gelöscht. Exportierte Dateien (PDF, CSV oder DXF) werden an den von Ihnen gewählten Speicherort geschrieben und nur über die von Ihnen ausgewählten Optionen geteilt. Weder die App noch diese Website übermitteln uns Ihre Projekteingaben oder Ergebnisse."],
+                    ["Keine Konten.", "Die App erfordert kein Konto, keinen Login, keinen Namen und keine E-Mail-Adresse. Es wird kein Zugriff auf Standort, Kontakte, Kamera, Mikrofon oder Fotos angefordert."],
+                    ["Werbung.", "Die kostenlose Version der App zeigt Werbung von Google AdMob. Zur Bereitstellung und Messung von Anzeigen kann das Google SDK die Werbe-ID Ihres Geräts (Android Advertising ID oder Apple IDFA), IP-Adresse, Gerätetyp und Betriebssystemversion, App-Version sowie Ihre Interaktionen mit Anzeigen verarbeiten. Diese Verarbeitung unterliegt der Datenschutzerklärung von Google. Der Kauf der kostenpflichtigen Version entfernt Werbung, und das Werbe-SDK fordert keine Anzeigen mehr an."],
+                    ["In-App-Käufe.", "Die kostenpflichtige Freischaltung ist ein einmaliger Kauf, der vollständig über Google Play oder den Apple App Store abgewickelt wird. Wir erhalten lediglich die Bestätigung der Gültigkeit; wir erhalten weder Namen noch Kartennummern oder Rechnungsadressen. Die Wiederherstellung eines Kaufs auf einem neuen Gerät nutzt die Mechanismen des Stores. Rückerstattungen werden durch den Store nach dessen Bedingungen abgewickelt."],
+                    ["Website-Einstellungen.", "Diese Website speichert Ihre gewählte Sprache im lokalen Speicher Ihres Browsers, um Ihre Auswahl bei späteren Besuchen zu übernehmen."],
+                    ["Technische Daten.", "Unsere Hosting-Infrastruktur kann vorübergehend IP-Adresse, Browser- und Gerätedaten, aufgerufene Seiten und Zeitstempel verarbeiten, um die Website bereitzustellen, die Sicherheit zu wahren und Fehler zu beheben."],
+                    ["Freiwillig bereitgestellte Informationen.", "Wenn Sie BlackSea Labs über einen Supportkanal des App-Stores kontaktieren, verarbeiten wir Ihre Nachricht und die angegebenen Kontaktdaten, um antworten zu können."]
+                ],
+                useTitle: "3. Verwendung von Informationen", useText: "Wir verwenden Informationen nur, soweit dies erforderlich ist, um Perfect Structure bereitzustellen und zu warten, Werbung in der kostenlosen Version anzuzeigen und zu messen, In-App-Käufe zu überprüfen, Website-Einstellungen zu speichern, den Dienst zu schützen, Fehler zu beheben, auf Supportanfragen zu antworten und rechtliche Verpflichtungen zu erfüllen.",
+                sharingTitle: "4. Weitergabe und Drittanbieter", sharingText1: "BlackSea Labs verkauft keine personenbezogenen Daten. Wir können Dienstleister für Hosting und Inhaltsbereitstellung einsetzen, sofern angemessene Sicherheitsvorkehrungen getroffen wurden, oder Informationen offenlegen, wenn dies gesetzlich vorgeschrieben oder zum Schutz von Rechten und Sicherheit erforderlich ist.", sharingText2: "Die App verwendet Google AdMob, um Werbung anzuzeigen. Google fungiert als unabhängiger Verantwortlicher für die unter \"Werbung\" beschriebenen Daten. Weitere Details finden Sie in der Datenschutzerklärung von Google (policies.google.com/privacy) und auf der Seite zu Googles Werbetechnologien (policies.google.com/technologies/ads).", sharingText3: "In-App-Käufe werden von Google Play Billing oder Apple In-App Purchase gemäß deren jeweiligen Datenschutzrichtlinien verarbeitet.", sharingText4: "Die Website verlinkt auf den Apple App Store und Google Play. Das Einführungsvideo wird erst von YouTube geladen, wenn Sie es abspielen. Diese Dienste können technische Informationen wie Ihre IP-Adresse erhalten und wenden ihre eigenen Datenschutzrichtlinien an.",
+                retentionTitle: "5. Speicherung und Sicherheit", retentionText: "Wir speichern personenbezogene Daten nur so lange, wie es für die beschriebenen Zwecke oder gesetzlich erforderlich ist. Gespeicherte Berechnungen verbleiben auf Ihrem Gerät, bis Sie diese löschen oder die App deinstallieren. Spracheinstellungen bleiben in Ihrem Browser, bis Sie sie löschen. Werbedaten werden von Google nach eigenen Richtlinien aufbewahrt. Wir setzen angemessene Schutzmaßnahmen ein, jedoch ist kein Speicher- oder Übertragungsverfahren vollständig sicher.",
+                choicesTitle: "6. Ihre Wahlmöglichkeiten und Rechte",
+                choicesItems: [
+                    ["Werbezustimmung.", "In der Europäischen Wirtschaftsregion, dem Vereinigten Königreich oder der Schweiz bittet die App um Ihre Zustimmung, bevor Werbung angefordert wird. Sie können zustimmen, ablehnen oder die Optionen nach Zweck verwalten und Ihre Auswahl jederzeit im App-Menü unter \"Anzeigen-Datenschutzoptionen\" ändern."],
+                    ["App-Tracking-Transparenz (iOS).", "Auf iOS bittet die App über die Apple-Eingabeaufforderung um Erlaubnis zum Tracking. Eine Ablehnung entfernt keine Werbung, stoppt jedoch personalisierte Werbung."],
+                    ["Geräteeinstellungen.", "Auf jedem Gerät können Sie Ihre Werbe-ID zurücksetzen oder löschen und personalisierte Werbung deaktivieren: Android — Einstellungen, Google, Anzeigen; iOS — Einstellungen, Datenschutz & Sicherheit, Tracking und Apple-Werbung."],
+                    ["Website-Einstellung.", "Sie können die gespeicherte Spracheinstellung über Ihre Browsereinstellungen löschen."],
+                    ["Ihre Rechte.", "Je nach Wohnort können Sie das Recht haben, Auskunft, Berichtigung, Löschung, Einschränkung oder eine Kopie Ihrer mit einer Supportanfrage verknüpften persönlichen Daten zu verlangen sowie einer Verarbeitung zu widersprechen oder die Zustimmung zu widerrufen. Da die App keine persönlichen Daten von Ihnen auf unseren Systemen speichert, sollten Anfragen zu Werbedaten über die oben genannten Steuerelemente an Google gerichtet werden. Anfragen können einer Identitätsprüfung unterliegen. Sie haben möglicherweise auch das Recht, sich bei Ihrer Datenschutzbehörde zu beschweren."]
+                ],
+                childrenTitle: "7. Kinder", childrenText: "Perfect Structure ist ein professionelles technisches Werkzeug und richtet sich nicht an Kinder unter 13 Jahren (oder dem entsprechenden Mindestalter in Ihrer Gerichtsbarkeit). Wir erfassen wissentlich keine personenbezogenen Daten von Kindern.",
+                changesTitle: "8. Änderungen dieser Erklärung", changesText: "Wir können diese Erklärung aktualisieren, um Änderungen an Perfect Structure, unseren Praktiken oder gesetzlichen Anforderungen widerzuspiegeln. Wir werden die überarbeitete Version auf dieser Seite veröffentlichen und das Aktualisierungsdatum ändern.",
+                contactTitle: "9. Kontakt", contactText: "Bei Fragen oder Anfragen zum Datenschutz kontaktieren Sie BlackSea Labs über die Supportdetails, die im offiziellen Store-Eintrag von Perfect Structure angegeben sind.", appStore: "Eintrag im Apple App Store", playStore: "Eintrag bei Google Play"
+            },
+            es: {
+                pageTitle: "Política de privacidad", back: "VOLVER AL INICIO", updated: "Última actualización: 1 de septiembre de 2026", tocTitle: "En esta página",
+                nav: ["Alcance", "Información", "Cómo la usamos", "Divulgación", "Conservación", "Sus opciones", "Niños", "Cambios", "Contacto"],
+                intro: "Esta Política de privacidad explica cómo BlackSea Labs trata la información cuando utiliza la aplicación Perfect Structure, visita este sitio web o accede a servicios de terceros.",
+                scopeTitle: "1. Alcance", scopeText: "Esta política se aplica a la aplicación móvil Perfect Structure para Android e iOS y al sitio web operado por BlackSea Labs. Las plataformas de terceros, incluidas Google Play, Apple App Store, Google AdMob y YouTube, tienen sus propias prácticas de privacidad y no están controladas por esta política.",
+                informationTitle: "2. Información que tratamos",
+                informationItems: [
+                    ["Datos de la aplicación.", "Perfect Structure procesa las entradas técnicas y resultados completamente en su dispositivo. Los cálculos que guarda se almacenan solo en la memoria local de la app en su dispositivo y se eliminan al desinstalarla. Los archivos que exporta (PDF, CSV o DXF) se guardan en la ubicación que elija y se comparten solo mediante las opciones que seleccione. Ni la app ni este sitio nos transmiten sus datos de proyectos o resultados."],
+                    ["Sin cuentas.", "La app no requiere cuenta, inicio de sesión, nombre ni correo electrónico, y no solicita acceso a ubicación, contactos, cámara, micrófono ni fotos."],
+                    ["Publicidad.", "La versión gratuita muestra anuncios servidos por Google AdMob. Para publicar y medir anuncios, el SDK de Google puede procesar su identificador de publicidad (Android Advertising ID o Apple IDFA), dirección IP, tipo de dispositivo, versión del sistema operativo, versión de la app y sus interacciones con los anuncios. Este procesamiento se rige por la Política de privacidad de Google. Comprar el desbloqueo de pago elimina los anuncios y el SDK ya no solicita publicidad."],
+                    ["Compras en la aplicación.", "El desbloqueo de pago es una compra única no consumible procesada íntegramente por Google Play o Apple App Store. Recibimos confirmación de validez; no recibimos su nombre, número de tarjeta ni dirección de facturación. Restaurar una compra usa el mecanismo de la propia tienda, y los reembolsos los gestiona la tienda bajo sus condiciones."],
+                    ["Preferencias del sitio web.", "El sitio guarda el idioma seleccionado en el almacenamiento local de su navegador para recordarlo en futuras visitas."],
+                    ["Datos técnicos.", "Nuestra infraestructura de alojamiento puede tratar temporalmente su IP, datos del navegador y dispositivo, páginas solicitadas y marcas de tiempo para ofrecer el sitio, mantener la seguridad y diagnosticar errores."],
+                    ["Información que decide proporcionar.", "Si contacta a BlackSea Labs mediante un canal de soporte de la tienda, tratamos su mensaje y los datos de contacto proporcionados para responderle."]
+                ],
+                useTitle: "3. Cómo utilizamos la información", useText: "Utilizamos la información solo cuando es razonablemente necesario para ofrecer y mantener Perfect Structure, mostrar y medir publicidad en la versión gratuita, verificar compras, recordar preferencias del sitio, proteger el servicio, resolver problemas, responder solicitudes de soporte y cumplir obligaciones legales.",
+                sharingTitle: "4. Divulgación y servicios de terceros", sharingText1: "BlackSea Labs no vende su información personal. Podemos utilizar proveedores para alojamiento y distribución de contenido bajo garantías adecuadas, o divulgar información cuando lo exija la ley o sea necesario para proteger derechos y seguridad.", sharingText2: "La app usa Google AdMob para mostrar publicidad. Google actúa como controlador independiente de los datos descritos en \"Publicidad\"; consulte la Política de privacidad de Google (policies.google.com/privacy) y su página de tecnologías publicitarias (policies.google.com/technologies/ads) para más detalles.", sharingText3: "Las compras dentro de la aplicación son procesadas por Google Play Billing o Apple In-App Purchase bajo sus respectivas políticas de privacidad.", sharingText4: "El sitio enlaza con Apple App Store y Google Play. El vídeo de presentación se carga desde YouTube solo cuando decide reproducirlo. Estos servicios pueden recibir datos técnicos como su IP y aplican sus propias políticas.",
+                retentionTitle: "5. Conservación y seguridad", retentionText: "Conservamos la información personal solo durante el tiempo necesario para los fines descritos o exigido por ley. Los cálculos guardados permanecen en su dispositivo hasta que los borre o desinstale la app. Las preferencias de idioma siguen en su navegador hasta que las elimine. Google conserva los datos publicitarios bajo sus propias políticas. Aplicamos medidas de seguridad razonables, pero ningún método de almacenamiento o transmisión es totalmente seguro.",
+                choicesTitle: "6. Sus opciones y derechos",
+                choicesItems: [
+                    ["Consentimiento publicitario.", "Si se encuentra en el Espacio Económico Europeo, Reino Unido o Suiza, la app pide su consentimiento antes de solicitar anuncios. Puede aceptar, rechazar o gestionar opciones por finalidad, y cambiar su elección en cualquier momento desde el menú \"Opciones de privacidad de anuncios\" de la app."],
+                    ["Transparencia al rastreo (iOS).", "En iOS, la app solicita permiso para rastrear mediante el aviso de Apple. Rechazarlo no elimina los anuncios, pero detiene la publicidad personalizada."],
+                    ["Ajustes del dispositivo.", "En cualquier dispositivo puede restablecer o borrar su identificador de publicidad y optar por no recibir anuncios personalizados: Android — Ajustes, Google, Anuncios; iOS — Ajustes, Privacidad y seguridad, Rastreo y Publicidad de Apple."],
+                    ["Preferencia del sitio web.", "Puede borrar el idioma guardado desde la configuración del navegador."],
+                    ["Sus derechos.", "Según su lugar de residencia, puede tener derechos para solicitar acceso, rectificación, eliminación, limitación o una copia de información personal asociada a una solicitud de soporte, y oponerse o retirar su consentimiento para ciertos tratamientos. Como la app no guarda datos personales en nuestros sistemas, las solicitudes sobre datos publicitarios deben dirigirse a Google mediante los controles anteriores. Las solicitudes pueden estar sujetas a verificación de identidad y limitaciones legales. También puede presentar una reclamación ante su autoridad local de protección de datos."]
+                ],
+                childrenTitle: "7. Niños", childrenText: "Perfect Structure es una herramienta de ingeniería profesional y no está dirigida a niños menores de 13 años (o la edad mínima equivalente en su jurisdicción). No recopilamos deliberadamente información personal de niños.",
+                changesTitle: "8. Cambios en esta política", changesText: "Podemos actualizar esta política para reflejar cambios en Perfect Structure, en nuestras prácticas o en requisitos aplicables. Publicaremos la versión revisada aquí y cambiaremos la fecha de actualización superior.",
+                contactTitle: "9. Contacto", contactText: "Para consultas o solicitudes de privacidad, contacte con BlackSea Labs mediante los datos de soporte mostrados en la ficha oficial de Perfect Structure en la tienda.", appStore: "Ficha de Apple App Store", playStore: "Ficha de Google Play"
+            },
+            fr: {
+                pageTitle: "Politique de confidentialité", back: "RETOUR À L’ACCUEIL", updated: "Dernière mise à jour : 1 septembre 2026", tocTitle: "Sur cette page",
+                nav: ["Champ d’application", "Informations", "Utilisation", "Partage", "Conservation", "Vos choix", "Enfants", "Modifications", "Contact"],
+                intro: "Cette Politique de confidentialité explique comment BlackSea Labs traite les informations lorsque vous utilisez l’application Perfect Structure, consultez ce site ou accédez à des services tiers.",
+                scopeTitle: "1. Champ d’application", scopeText: "Cette politique s’applique à l’application mobile Perfect Structure (Android et iOS) et au site exploité par BlackSea Labs. Les plateformes tierces, incluant Google Play, l'Apple App Store, Google AdMob et YouTube, ont leurs propres pratiques et ne sont pas régies par cette politique.",
+                informationTitle: "2. Informations traitées",
+                informationItems: [
+                    ["Données de l’application.", "Perfect Structure traite les données d'ingénierie et les résultats entièrement sur votre appareil. Les calculs sauvegardés sont stockés uniquement dans la mémoire locale de l'application et sont supprimés lors de la désinstallation. Les fichiers exportés (PDF, CSV, DXF) sont enregistrés à l'emplacement de votre choix et partagés uniquement via les options que vous sélectionnez. L'application et ce site ne nous transmettent pas vos données."],
+                    ["Aucun compte.", "L'application ne requiert aucun compte, connexion, nom ou e-mail, et ne demande pas l'accès à votre position, vos contacts, appareil photo, micro ou photos."],
+                    ["Publicité.", "La version gratuite affiche des annonces diffusées par Google AdMob. Pour diffuser et mesurer ces annonces, le SDK de Google peut traiter votre identifiant publicitaire (Android Advertising ID ou Apple IDFA), adresse IP, type d'appareil, version du système et vos interactions avec les annonces. Ce traitement est régi par la Politique de confidentialité de Google. L'achat de la version payante supprime les annonces et le SDK cesse d'en demander."],
+                    ["Achats intégrés.", "Le déverrouillage payant est un achat unique non consommable traité entièrement par Google Play ou l'Apple App Store. Nous recevons la confirmation de validité; nous ne recevons pas votre nom, numéro de carte ou adresse de facturation. La restauration d'un achat utilise le mécanisme de la boutique, et les remboursements sont gérés par celle-ci."],
+                    ["Préférences du site.", "Le site enregistre la langue choisie dans le stockage local de votre navigateur afin de la mémoriser lors de vos prochaines visites."],
+                    ["Données techniques.", "Notre infrastructure d’hébergement peut traiter temporairement l’adresse IP, les données du navigateur et de l’appareil, les pages demandées et les horodatages afin de fournir le site, d’assurer sa sécurité et de diagnostiquer les erreurs."],
+                    ["Informations fournies volontairement.", "Si vous contactez BlackSea Labs via un canal d’assistance de la boutique d’applications, nous traitons votre message et les coordonnées fournies afin de vous répondre."]
+                ],
+                useTitle: "3. Utilisation des informations", useText: "Nous utilisons les informations uniquement lorsque cela est nécessaire pour fournir et maintenir Perfect Structure, afficher et mesurer la publicité (version gratuite), vérifier les achats intégrés, mémoriser les préférences, protéger le service, résoudre les problèmes, répondre aux demandes d’assistance et respecter nos obligations légales.",
+                sharingTitle: "4. Partage et services tiers", sharingText1: "BlackSea Labs ne vend pas vos informations personnelles. Nous pouvons faire appel à des prestataires d’hébergement et de diffusion de contenu sous réserve de garanties appropriées, ou divulguer des informations lorsque la loi l’exige ou pour protéger les droits et la sécurité.", sharingText2: "L'application utilise Google AdMob pour afficher des annonces. Google agit en tant que responsable de traitement indépendant pour les données décrites sous « Publicité »; consultez la Politique de confidentialité de Google (policies.google.com/privacy) et sa page sur les technologies publicitaires (policies.google.com/technologies/ads).", sharingText3: "Les achats intégrés sont traités par Google Play Billing ou Apple In-App Purchase selon leurs propres politiques de confidentialité.", sharingText4: "Le site contient des liens vers l’Apple App Store et Google Play. La vidéo de présentation est chargée depuis YouTube uniquement lorsque vous choisissez de la lire. Ces services peuvent recevoir des données techniques telles que votre adresse IP et appliquent leurs propres politiques.",
+                retentionTitle: "5. Conservation et sécurité", retentionText: "Nous conservons les informations personnelles uniquement pendant la durée nécessaire aux finalités décrites ou imposée par la loi. Les calculs sauvegardés restent sur votre appareil jusqu'à leur suppression. La préférence linguistique reste dans le navigateur jusqu’à sa suppression. Les données publicitaires sont conservées par Google selon ses propres politiques. Nous appliquons des mesures de protection raisonnables, mais aucun mode de stockage ou de transmission n’est totalement sûr.",
+                choicesTitle: "6. Vos choix et vos droits",
+                choicesItems: [
+                    ["Consentement publicitaire.", "Si vous résidez dans l'Espace économique européen, au Royaume-Uni ou en Suisse, l'application demande votre consentement avant de demander des annonces. Vous pouvez accepter, refuser ou gérer les options par finalité, et modifier votre choix via le menu de l'application sous « Options de confidentialité des annonces »."],
+                    ["Transparence du suivi des apps (iOS).", "Sur iOS, l'application demande l'autorisation de suivi via l'invite d'Apple. Refuser ne supprime pas les annonces, mais arrête la publicité personnalisée."],
+                    ["Paramètres de l'appareil.", "Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire et désactiver les annonces personnalisées : Android — Paramètres, Google, Annonces; iOS — Réglages, Confidentialité et sécurité, Suivi et Publicité Apple."],
+                    ["Préférence du site.", "Vous pouvez supprimer la langue enregistrée dans les paramètres de votre navigateur."],
+                    ["Vos droits.", "Selon votre lieu de résidence, vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou une copie de vos informations associées à une demande d'assistance, et vous opposer ou retirer votre consentement à certains traitements. Étant donné que l'application ne détient aucune de vos données personnelles sur nos systèmes, les demandes concernant les données publicitaires doivent être adressées à Google. Les demandes peuvent être soumises à une vérification d’identité. Vous pouvez également introduire une réclamation auprès de votre autorité de protection des données."]
+                ],
+                childrenTitle: "7. Enfants", childrenText: "Perfect Structure est un outil d'ingénierie professionnel et n'est pas destiné aux enfants de moins de 13 ans (ou l'âge minimum équivalent dans votre juridiction). Nous ne collectons pas sciemment d'informations personnelles auprès d'enfants.",
+                changesTitle: "8. Modifications de cette politique", changesText: "Nous pouvons mettre à jour cette politique pour refléter les changements apportés à Perfect Structure, à nos pratiques ou aux exigences applicables. La version révisée sera publiée sur cette page avec la nouvelle date de mise à jour.",
+                contactTitle: "9. Nous contacter", contactText: "Pour toute question relative à la confidentialité, contactez BlackSea Labs à l’aide des coordonnées d’assistance du développeur indiquées sur la fiche officielle de Perfect Structure.", appStore: "Fiche Apple App Store", playStore: "Fiche Google Play"
+            },
+            it: {
+                pageTitle: "Informativa sulla privacy", back: "TORNA ALLA HOME", updated: "Ultimo aggiornamento: 1 settembre 2026", tocTitle: "In questa pagina",
+                nav: ["Ambito", "Informazioni", "Utilizzo", "Condivisione", "Conservazione", "Le tue scelte", "Bambini", "Modifiche", "Contatti"],
+                intro: "Questa Informativa sulla privacy spiega come BlackSea Labs tratta le informazioni quando utilizzi l’app Perfect Structure, visiti questo sito o accedi a servizi di terze parti.",
+                scopeTitle: "1. Ambito", scopeText: "Questa informativa si applica all’app mobile Perfect Structure per Android e iOS e al sito gestito da BlackSea Labs. Piattaforme e siti di terze parti, tra cui Google Play, Apple App Store, Google AdMob e YouTube, hanno le proprie pratiche sulla privacy e non sono controllati da questa informativa.",
+                informationTitle: "2. Informazioni trattate",
+                informationItems: [
+                    ["Dati dell’app.", "Perfect Structure elabora input e risultati interamente sul tuo dispositivo. I calcoli salvati sono archiviati solo nella memoria locale dell'app e vengono rimossi disinstallando l'app. I file esportati (PDF, CSV o DXF) vengono salvati nella posizione che scegli e condivisi solo tramite le opzioni che selezioni. Né l'app né questo sito ci trasmettono i tuoi dati o risultati di progetto."],
+                    ["Nessun account.", "L'app non richiede account, accesso, nome o e-mail e non richiede l'accesso a posizione, contatti, fotocamera, microfono o foto."],
+                    ["Pubblicità.", "La versione gratuita mostra annunci di Google AdMob. Per pubblicare e misurare gli annunci, l'SDK di Google potrebbe elaborare il tuo identificatore pubblicitario (Android Advertising ID o Apple IDFA), indirizzo IP, tipo di dispositivo, versione del sistema operativo e le tue interazioni con gli annunci. Ciò è regolato dalle Norme sulla privacy di Google. L'acquisto della versione a pagamento rimuove gli annunci e l'SDK non li richiede più."],
+                    ["Acquisti in-app.", "Lo sblocco a pagamento è un acquisto una tantum, non di consumo, elaborato interamente da Google Play o dall'Apple App Store. Riceviamo la conferma della validità dell'acquisto; non riceviamo il tuo nome, numero di carta o indirizzo di fatturazione. Il ripristino di un acquisto utilizza il meccanismo dello store e i rimborsi sono gestiti dallo store."],
+                    ["Preferenze del sito web.", "Il sito salva la lingua selezionata nella memoria locale del browser per ricordarla nelle visite successive."],
+                    ["Dati tecnici.", "L’infrastruttura di hosting può trattare temporaneamente indirizzo IP, dati del browser e del dispositivo, pagine richieste e orari per fornire il sito, mantenerlo sicuro e diagnosticare errori."],
+                    ["Informazioni fornite volontariamente.", "Se contatti BlackSea Labs tramite un canale di assistenza dello store, trattiamo il messaggio e i recapiti forniti per poterti rispondere."]
+                ],
+                useTitle: "3. Come utilizziamo le informazioni", useText: "Utilizziamo le informazioni solo quando ragionevolmente necessario per fornire e mantenere Perfect Structure, mostrare e misurare la pubblicità nella versione gratuita, verificare gli acquisti in-app, ricordare le preferenze del sito, proteggere il servizio, risolvere problemi, rispondere alle richieste di assistenza e rispettare gli obblighi di legge.",
+                sharingTitle: "4. Condivisione e servizi di terze parti", sharingText1: "BlackSea Labs non vende le tue informazioni personali. Possiamo utilizzare fornitori per hosting e distribuzione dei contenuti (con adeguate salvaguardie) o divulgare informazioni quando richiesto dalla legge o necessario per proteggere diritti e sicurezza.", sharingText2: "L'app utilizza Google AdMob per mostrare annunci. Google agisce come titolare autonomo per i dati descritti in \"Pubblicità\"; consulta le Norme sulla privacy di Google (policies.google.com/privacy) e la pagina sulle tecnologie pubblicitarie di Google (policies.google.com/technologies/ads).", sharingText3: "Gli acquisti in-app sono elaborati da Google Play Billing o Apple In-App Purchase in base alle rispettive norme sulla privacy.", sharingText4: "Il sito contiene link ad Apple App Store e Google Play. Il video introduttivo viene caricato da YouTube solo quando scegli di riprodurlo. Questi servizi possono ricevere dati tecnici come l’indirizzo IP e applicano le proprie informative.",
+                retentionTitle: "5. Conservazione e sicurezza", retentionText: "Conserviamo le informazioni personali solo per il tempo necessario alle finalità descritte o previsto dalla legge. I calcoli salvati rimangono sul dispositivo fino alla loro eliminazione. La lingua scelta rimane nel browser finché non la elimini. I dati pubblicitari sono conservati da Google in base alle sue policy. Adottiamo misure di protezione ragionevoli, ma nessun metodo di archiviazione o trasmissione è completamente sicuro.",
+                choicesTitle: "6. Le tue scelte e i tuoi diritti",
+                choicesItems: [
+                    ["Consenso pubblicitario.", "Nello Spazio economico europeo, nel Regno Unito o in Svizzera, l'app chiede il tuo consenso prima di richiedere annunci. Puoi accettare, rifiutare o gestire le opzioni per finalità e modificare la tua scelta in qualsiasi momento dal menu dell'app sotto \"Opzioni privacy annunci\"."],
+                    ["Tracciamento delle app (iOS).", "Su iOS, l'app richiede l'autorizzazione al tracciamento tramite il prompt di Apple. Il rifiuto non rimuove gli annunci, ma interrompe la pubblicità personalizzata."],
+                    ["Impostazioni del dispositivo.", "Su qualsiasi dispositivo puoi reimpostare o eliminare il tuo identificatore pubblicitario e rinunciare agli annunci personalizzati: Android — Impostazioni, Google, Annunci; iOS — Impostazioni, Privacy e sicurezza, Tracciamento e Pubblicità Apple."],
+                    ["Preferenza del sito web.", "Puoi eliminare la lingua salvata dalle impostazioni del browser."],
+                    ["I tuoi diritti.", "In base al luogo in cui vivi, puoi richiedere accesso, rettifica, cancellazione, limitazione o una copia delle informazioni personali associate a una richiesta di supporto, e opporti o revocare il consenso per determinati trattamenti. Poiché l'app non conserva i tuoi dati personali sui nostri sistemi, le richieste relative ai dati pubblicitari devono essere indirizzate a Google. Le richieste possono essere soggette a verifica dell’identità. Puoi inoltre presentare un reclamo all’autorità locale per la protezione dei dati."]
+                ],
+                childrenTitle: "7. Bambini", childrenText: "Perfect Structure è uno strumento di ingegneria professionale e non è rivolto a bambini di età inferiore a 13 anni (o all'età minima equivalente nella tua giurisdizione). Non raccogliamo intenzionalmente informazioni personali di bambini.",
+                changesTitle: "8. Modifiche all’informativa", changesText: "Possiamo aggiornare l’informativa per riflettere modifiche a Perfect Structure, alle nostre pratiche o ai requisiti applicabili. Pubblicheremo qui la versione aggiornata e modificheremo la data di aggiornamento.",
+                contactTitle: "9. Contatti", contactText: "Per domande o richieste sulla privacy, contatta BlackSea Labs tramite i dati di assistenza dello sviluppatore indicati nella pagina ufficiale di Perfect Structure.", appStore: "Pagina Apple App Store", playStore: "Pagina Google Play"
+            },
+            pt: {
+                pageTitle: "Política de privacidade", back: "VOLTAR AO INÍCIO", updated: "Última atualização: 1 de setembro de 2026", tocTitle: "Nesta página",
+                nav: ["Âmbito", "Informações", "Como usamos", "Partilha", "Conservação", "As suas escolhas", "Crianças", "Alterações", "Contacto"],
+                intro: "Esta Política de privacidade explica como a BlackSea Labs trata informações quando utiliza a aplicação Perfect Structure, visita este site ou acede a serviços de terceiros.",
+                scopeTitle: "1. Âmbito", scopeText: "Esta política aplica-se à aplicação móvel Perfect Structure (Android e iOS) e ao site operado pela BlackSea Labs. As plataformas de terceiros, incluindo Google Play, Apple App Store, Google AdMob e YouTube, têm as suas próprias práticas e não são controladas por esta política.",
+                informationTitle: "2. Informações que tratamos",
+                informationItems: [
+                    ["Dados da aplicação.", "A Perfect Structure processa as entradas de engenharia e resultados de cálculo inteiramente no seu dispositivo. Os cálculos guardados são armazenados apenas na memória local da aplicação e são removidos quando a aplicação é desinstalada. Os ficheiros exportados (PDF, CSV ou DXF) são guardados na localização que escolher e partilhados apenas através das opções selecionadas. Nem a aplicação nem o site transmitem as suas entradas ou resultados do projeto para nós."],
+                    ["Sem contas.", "A aplicação não exige conta, início de sessão, nome ou endereço de e-mail e não pede acesso à sua localização, contactos, câmara, microfone ou fotos."],
+                    ["Publicidade.", "A versão gratuita mostra anúncios apresentados pelo Google AdMob. Para publicar e medir anúncios, o SDK da Google pode processar o identificador de publicidade do seu dispositivo (Android Advertising ID ou Apple IDFA), endereço IP, tipo de dispositivo, versão do sistema operativo, versão da app e interações com anúncios. Este processamento é regido pela Política de Privacidade da Google. A compra da versão paga remove os anúncios e o SDK deixa de os solicitar."],
+                    ["Compras na aplicação.", "O desbloqueio pago é uma compra única e não consumível processada inteiramente pelo Google Play ou Apple App Store. Recebemos a confirmação de que a compra é válida; não recebemos o seu nome, número do cartão ou endereço de faturação. O restauro de uma compra num novo dispositivo utiliza o mecanismo da loja, e os reembolsos são geridos pela loja."],
+                    ["Preferências do site.", "O site guarda o idioma selecionado no armazenamento local do navegador para o recordar em visitas futuras."],
+                    ["Dados técnicos.", "A nossa infraestrutura de alojamento pode tratar temporariamente o endereço IP, dados do navegador e dispositivo, páginas solicitadas e horários para fornecer o site, manter a segurança e diagnosticar erros."],
+                    ["Informações fornecidas por si.", "Se contactar a BlackSea Labs através de um canal de suporte da loja de aplicações, tratamos a sua mensagem e os dados de contacto fornecidos para responder."]
+                ],
+                useTitle: "3. Como utilizamos as informações", useText: "Utilizamos informações apenas quando razoavelmente necessário para fornecer e manter a Perfect Structure, apresentar e medir publicidade na versão gratuita, verificar compras, recordar preferências do site, proteger o serviço, resolver problemas, responder a pedidos de suporte e cumprir obrigações legais.",
+                sharingTitle: "4. Partilha e serviços de terceiros", sharingText1: "A BlackSea Labs não vende as suas informações pessoais. Podemos recorrer a fornecedores de alojamento e distribuição de conteúdos sujeitos a salvaguardas adequadas, ou divulgar informações quando exigido por lei ou necessário para proteger direitos e segurança.", sharingText2: "A aplicação usa o Google AdMob para exibir publicidade. A Google atua como controladora independente dos dados descritos em \"Publicidade\"; consulte a Política de Privacidade da Google (policies.google.com/privacy) e a página de tecnologias de publicidade da Google (policies.google.com/technologies/ads).", sharingText3: "As compras integradas são processadas pelo Google Play Billing ou Apple In-App Purchase de acordo com as respetivas políticas de privacidade.", sharingText4: "O site contém ligações à Apple App Store e ao Google Play. O vídeo de introdução é carregado do YouTube apenas quando decide reproduzi-lo. Estes serviços podem receber dados técnicos, como o seu endereço IP, e aplicam as próprias políticas.",
+                retentionTitle: "5. Conservação e segurança", retentionText: "Conservamos informações pessoais apenas durante o tempo necessário para as finalidades descritas ou exigido por lei. Os cálculos guardados permanecem no dispositivo até serem eliminados por si. A preferência de idioma permanece no navegador até ser eliminada. Os dados de publicidade são mantidos pela Google ao abrigo das suas próprias políticas. Aplicamos medidas de proteção razoáveis, mas nenhum método de armazenamento ou transmissão é totalmente seguro.",
+                choicesTitle: "6. As suas escolhas e direitos",
+                choicesItems: [
+                    ["Consentimento de publicidade.", "Se estiver no Espaço Económico Europeu, Reino Unido ou Suíça, a app pede o seu consentimento antes de solicitar publicidade. Pode aceitar, recusar ou gerir opções por finalidade, e pode alterar a sua escolha a qualquer momento no menu da app em \"Opções de privacidade de anúncios\"."],
+                    ["Transparência de rastreio (iOS).", "No iOS, a aplicação pede permissão de rastreio através da notificação da Apple. Recusar não remove os anúncios; apenas para a publicidade personalizada."],
+                    ["Definições do dispositivo.", "Em qualquer dispositivo, pode repor ou apagar o seu identificador de publicidade e optar por não receber anúncios personalizados: Android — Definições, Google, Anúncios; iOS — Definições, Privacidade e Segurança, Rastreio e Publicidade da Apple."],
+                    ["Preferência do site.", "Pode apagar o idioma guardado nas definições do navegador."],
+                    ["Os seus direitos.", "Dependendo do local onde vive, pode ter o direito de solicitar acesso, correção, eliminação, limitação ou uma cópia das informações associadas a um pedido de suporte, e de se opor ou retirar o consentimento a certos processamentos. Como a aplicação não detém dados pessoais seus nos nossos sistemas, os pedidos relativos a dados de publicidade devem ser dirigidos à Google. Os pedidos podem estar sujeitos a verificação de identidade. Pode também apresentar uma reclamação à autoridade local de proteção de dados."]
+                ],
+                childrenTitle: "7. Crianças", childrenText: "A Perfect Structure é uma ferramenta de engenharia profissional e não é direcionada a crianças com menos de 13 anos (ou a idade mínima equivalente na sua jurisdição). Não recolhemos intencionalmente informações pessoais de crianças.",
+                changesTitle: "8. Alterações a esta política", changesText: "Podemos atualizar esta política para refletir alterações à Perfect Structure, às nossas práticas ou aos requisitos aplicáveis. Publicaremos aqui a versão revista e alteraremos a data de atualização acima.",
+                contactTitle: "9. Contacte-nos", contactText: "Para questões ou pedidos de privacidade, contacte a BlackSea Labs através dos dados de suporte do programador indicados na página oficial da Perfect Structure.", appStore: "Página da Apple App Store", playStore: "Página do Google Play"
+            },
+            ru: {
+                pageTitle: "Политика конфиденциальности", back: "НА ГЛАВНУЮ", updated: "Последнее обновление: 1 сентября 2026 г.", tocTitle: "На этой странице",
+                nav: ["Область действия", "Информация", "Использование", "Передача", "Хранение", "Ваши права", "Дети", "Изменения", "Контакты"],
+                intro: "Настоящая Политика конфиденциальности объясняет, как BlackSea Labs обрабатывает информацию при использовании приложения Perfect Structure, посещении этого сайта или переходе к сторонним сервисам.",
+                scopeTitle: "1. Область действия", scopeText: "Политика распространяется на мобильное приложение Perfect Structure для Android и iOS, а также на сайт Perfect Structure, управляемый BlackSea Labs. Сторонние платформы и сайты, включая Google Play, Apple App Store, Google AdMob и YouTube, применяют собственные правила конфиденциальности, не регулируемые этой политикой.",
+                informationTitle: "2. Обрабатываемая информация",
+                informationItems: [
+                    ["Данные приложения.", "Perfect Structure обрабатывает инженерные данные и результаты расчётов полностью на вашем устройстве. Сохранённые расчёты хранятся только в локальной памяти приложения на вашем телефоне или планшете и удаляются при удалении приложения. Экспортируемые файлы (PDF, CSV или DXF) сохраняются в выбранное вами место и передаются только через выбранные вами параметры обмена. Ни приложение, ни этот веб-сайт не передают нам данные ваших проектов."],
+                    ["Без аккаунтов.", "Приложению не требуются аккаунт, логин, имя или адрес электронной почты, и оно не запрашивает доступ к местоположению, контактам, камере, микрофону или фотографиям."],
+                    ["Реклама.", "В бесплатной версии приложения показывается реклама от Google AdMob. Для показа и оценки рекламы SDK от Google может обрабатывать рекламный идентификатор вашего устройства (Android Advertising ID или Apple IDFA), IP-адрес, тип устройства, версию ОС, версию приложения и данные о взаимодействии с рекламой. Это регулируется Политикой конфиденциальности Google. Приобретение платной версии удаляет рекламу, и рекламный SDK больше не делает запросов."],
+                    ["Встроенные покупки.", "Платная разблокировка является разовой покупкой, полностью обрабатываемой Google Play или Apple App Store. Мы получаем только подтверждение об успешной оплате; мы не получаем ваше имя, номер карты или платежный адрес. Восстановление покупок на новом устройстве происходит через механизм магазина, а возвраты средств обрабатываются магазином по его правилам."],
+                    ["Настройки сайта.", "Сайт сохраняет выбранный язык в локальном хранилище браузера, чтобы помнить ваш выбор при следующих посещениях."],
+                    ["Технические данные.", "Наша инфраструктура хостинга может временно обрабатывать IP-адрес, сведения о браузере и устройстве, запрошенные страницы и время запросов для работы и защиты сайта, а также диагностики ошибок."],
+                    ["Предоставленные вами сведения.", "Если вы обращаетесь в BlackSea Labs через канал поддержки магазина приложений, мы обрабатываем ваше сообщение и указанные контактные данные, чтобы ответить вам."]
+                ],
+                useTitle: "3. Использование информации", useText: "Мы используем информацию только в объёме, необходимом для предоставления и поддержки Perfect Structure, показа и оценки рекламы в бесплатной версии, проверки покупок, сохранения настроек сайта, защиты сервиса, устранения неполадок, ответа на обращения и выполнения требований закона.",
+                sharingTitle: "4. Передача и сторонние сервисы", sharingText1: "BlackSea Labs не продаёт персональную информацию. Мы можем привлекать поставщиков услуг хостинга и доставки контента (с соблюдением мер защиты) либо раскрывать сведения, когда этого требует закон или защита прав и безопасности.", sharingText2: "Приложение использует Google AdMob для показа рекламы. Google выступает в качестве независимого контролёра данных, описанных в разделе «Реклама»; для получения подробной информации ознакомьтесь с Политикой конфиденциальности Google (policies.google.com/privacy) и страницей о рекламных технологиях (policies.google.com/technologies/ads).", sharingText3: "Покупки внутри приложения обрабатываются через Google Play Billing или Apple In-App Purchase в соответствии с их политиками конфиденциальности.", sharingText4: "На сайте есть ссылки на Apple App Store и Google Play. Ознакомительное видео загружается с YouTube только после запуска пользователем. Эти сервисы могут получать технические данные (например, IP-адрес) и применяют собственные политики.",
+                retentionTitle: "5. Хранение и безопасность", retentionText: "Мы храним персональную информацию только столько, сколько необходимо для указанных целей или требуется законом. Сохраненные расчёты остаются на устройстве до их удаления вами. Языковая настройка остаётся в браузере до её удаления. Рекламные данные хранятся Google согласно её правилам. Мы применяем разумные меры защиты, однако ни один способ хранения или передачи не является полностью безопасным.",
+                choicesTitle: "6. Ваш выбор и права",
+                choicesItems: [
+                    ["Согласие на показ рекламы.", "Если вы находитесь в Европейской экономической зоне, Великобритании или Швейцарии, приложение запрашивает ваше согласие перед показом рекламы. Вы можете согласиться, отказаться или настроить параметры по целям, и в любой момент изменить выбор в меню приложения в разделе «Настройки конфиденциальности рекламы»."],
+                    ["Прозрачность отслеживания (iOS).", "В iOS приложение запрашивает разрешение на отслеживание через системный запрос Apple. Отказ не убирает рекламу, а только отключает персонализацию объявлений."],
+                    ["Настройки устройства.", "На любом устройстве вы можете сбросить рекламный идентификатор и отказаться от персонализированной рекламы: Android — Настройки, Google, Реклама; iOS — Настройки, Конфиденциальность и безопасность, Отслеживание и Реклама от Apple."],
+                    ["Настройки сайта.", "Сохранённый язык можно удалить в настройках браузера."],
+                    ["Ваши права.", "В зависимости от региона проживания вы можете запросить доступ, исправление, удаление, ограничение обработки или копию информации, связанной с запросом в службу поддержки, а также отозвать согласие. Поскольку приложение не хранит ваши персональные данные в наших системах, запросы по рекламным данным следует направлять в Google с помощью настроек выше. Для обработки запроса может потребоваться подтверждение личности. Вы также можете обратиться в местный орган по защите данных."]
+                ],
+                childrenTitle: "7. Дети", childrenText: "Perfect Structure является профессиональным инженерным инструментом и не предназначено для детей младше 13 лет (или эквивалентного минимального возраста в вашей юрисдикции). Мы намеренно не собираем личную информацию у детей.",
+                changesTitle: "8. Изменения политики", changesText: "Мы можем обновлять эту политику при изменении Perfect Structure, наших процедур или применимых требований. Новая версия будет опубликована здесь с обновлённой датой.",
+                contactTitle: "9. Связаться с нами", contactText: "По вопросам конфиденциальности обращайтесь в BlackSea Labs по контактным данным разработчика, указанным на официальной странице Perfect Structure в магазине приложений.", appStore: "Страница в Apple App Store", playStore: "Страница в Google Play"
+            },
+            tr: {
+                pageTitle: "Gizlilik Politikası", back: "ANA SAYFAYA DÖN", updated: "Son güncelleme: 1 Eylül 2026", tocTitle: "Bu sayfada",
+                nav: ["Kapsam", "Bilgiler", "Nasıl kullanıyoruz", "Paylaşım", "Saklama", "Seçimleriniz", "Çocuklar", "Değişiklikler", "İletişim"],
+                intro: "Bu Gizlilik Politikası; Perfect Structure uygulamasını veya bu internet sitesini kullandığınızda ve üçüncü taraf hizmetlerine yönlendiren bağlantıları izlediğinizde BlackSea Labs'in bilgileri nasıl işlediğini açıklar.",
+                scopeTitle: "1. Kapsam", scopeText: "Bu politika, Android ve iOS için Perfect Structure mobil uygulaması ve BlackSea Labs tarafından işletilen Perfect Structure internet sitesi için geçerlidir. Google Play, Apple App Store, Google AdMob ve YouTube dâhil olmak üzere üçüncü taraf platformlar ve siteler kendi gizlilik uygulamalarına sahiptir ve bu politika kapsamında kontrol edilmezler.",
+                informationTitle: "2. İşlediğimiz bilgiler",
+                informationItems: [
+                    ["Uygulama verileri.", "Perfect Structure, mühendislik girdilerini ve hesaplama sonuçlarını tamamen cihazınızda işler. Kaydettiğiniz hesaplamalar yalnızca telefonunuzun veya tabletinizin yerel depolama alanında saklanır ve uygulama kaldırıldığında silinir. Dışa aktardığınız dosyalar (PDF, CSV veya DXF) seçtiğiniz konuma yazılır ve yalnızca seçtiğiniz paylaşım seçenekleri aracılığıyla paylaşılır. Ne uygulama ne de bu internet sitesi proje girdilerinizi veya sonuçlarınızı bize iletmez."],
+                    ["Hesap yok.", "Uygulama bir hesap, oturum açma, ad veya e-posta adresi gerektirmez ve konumunuza, kişilerinize, kameranıza, mikrofonunuza veya fotoğraflarınıza erişim talep etmez."],
+                    ["Reklamlar.", "Uygulamanın ücretsiz sürümü, Google AdMob tarafından sunulan reklamları gösterir. Reklamları sunmak ve ölçmek için Google'ın SDK'sı cihazınızın reklam tanımlayıcısını (Android Reklam Kimliği veya Apple IDFA), IP adresini, cihaz türünü ve işletim sistemi sürümünü, uygulama sürümünü ve reklamlarla etkileşimlerinizi işleyebilir. Bu işlem, Google'ın Gizlilik Politikası'na tabidir. Ücretli kilidi açmak reklamları kaldırır ve reklam SDK'sı artık reklam talep etmez."],
+                    ["Uygulama içi satın alma.", "Ücretli kilit açma, tamamen Google Play veya Apple App Store tarafından işlenen tek seferlik, tüketilmeyen bir satın alma işlemidir. Bir satın alma işleminin geçerli olduğuna dair onay alırız; adınızı, ödeme kartı numaranızı veya fatura adresinizi almayız. Satın alma işlemini yeni bir cihazda geri yüklemek, mağazanın kendi geri yükleme mekanizmasını kullanır ve iadeler mağaza tarafından kendi şartları altında gerçekleştirilir."],
+                    ["Site tercihleri.", "Bu site, sonraki ziyaretlerde tercihinizi hatırlamak için seçtiğiniz dili tarayıcınızın yerel depolama alanında saklar."],
+                    ["Teknik veriler.", "Barındırma altyapımız; siteyi sunmak, güvenliği sağlamak ve hataları incelemek amacıyla IP adresi, tarayıcı ve cihaz bilgileri, istenen sayfalar ile zaman bilgilerini geçici olarak işleyebilir."],
+                    ["Sizin sağladığınız bilgiler.", "Bir uygulama mağazası destek kanalı üzerinden BlackSea Labs ile iletişime geçerseniz, yanıt verebilmek için mesajınızı ve paylaştığınız iletişim bilgilerini işleriz."]
+                ],
+                useTitle: "3. Bilgileri nasıl kullanıyoruz", useText: "Bilgileri yalnızca Perfect Structure'ı sunmak ve sürdürmek, ücretsiz sürümde reklamları göstermek ve ölçmek, uygulama içi satın alımları doğrulamak, site tercihlerini hatırlamak, hizmeti korumak, sorunları gidermek, destek taleplerini yanıtlamak ve yasal yükümlülükleri yerine getirmek için makul ölçüde gerekli olduğunda kullanırız.",
+                sharingTitle: "4. Paylaşım ve üçüncü taraf hizmetleri", sharingText1: "BlackSea Labs kişisel bilgilerinizi satmaz. Site barındırma ve içerik sunumu için (uygun güvencelere tabi olmak şartıyla) hizmet sağlayıcılardan yararlanabilir veya yasaların gerektirdiği ya da hakları ve güvenliği korumak için gerekli olduğu durumlarda bilgi açıklayabiliriz.", sharingText2: "Uygulama, reklam göstermek için Google AdMob kullanır. Google, yukarıdaki \"Reklamlar\" bölümünde açıklanan veriler için bağımsız bir veri sorumlusu olarak hareket eder; ayrıntılar için Google'ın Gizlilik Politikası'na (policies.google.com/privacy) ve Google'ın reklam teknolojileri sayfasına (policies.google.com/technologies/ads) bakın.", sharingText3: "Uygulama içi satın alımlar, kendi gizlilik politikaları kapsamında Google Play Faturalandırma veya Apple Uygulama İçi Satın Alma tarafından işlenir.", sharingText4: "Site, Apple App Store ve Google Play'e bağlantılar içerir. Tanıtım videosu yalnızca oynatmayı seçtiğinizde YouTube'dan yüklenir. Bu hizmetler IP adresi gibi teknik bilgileri alabilir ve kendi gizlilik politikalarını uygular.",
+                retentionTitle: "5. Veri saklama ve güvenlik", retentionText: "Kişisel bilgileri yalnızca yukarıda belirtilen amaçlar için gerekli olduğu veya yasaların gerektirdiği süre boyunca saklarız. Kaydedilen hesaplamalar siz onları silene veya uygulamayı kaldırana kadar cihazınızda kalır. Dil tercihi siz temizleyene kadar tarayıcıda kalır. Reklam verileri Google tarafından kendi politikaları kapsamında saklanır. Makul idari ve teknik güvenlik önlemleri uygularız; ancak hiçbir saklama veya aktarım yöntemi tamamen güvenli değildir.",
+                choicesTitle: "6. Seçimleriniz ve haklarınız",
+                choicesItems: [
+                    ["Reklam izni.", "Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz, uygulama herhangi bir reklam talep etmeden önce izninizi ister. İzin verebilir, reddedebilir veya seçenekleri amaca göre yönetebilirsiniz. Seçiminizi istediğiniz zaman uygulamanın menüsünden \"Reklam gizlilik seçenekleri\" altından değiştirebilirsiniz."],
+                    ["Uygulama Takibi Şeffaflığı (iOS).", "iOS'te uygulama, Apple'ın istemi aracılığıyla takip izni ister. Reddetmek reklamları kaldırmaz; kişiselleştirilmiş reklamcılığı durdurur."],
+                    ["Cihaz ayarları.", "Herhangi bir cihazda reklam tanımlayıcınızı sıfırlayabilir veya silebilir ve kişiselleştirilmiş reklamcılıktan çıkabilirsiniz: Android — Ayarlar, Google, Reklamlar; iOS — Ayarlar, Gizlilik ve Güvenlik, Takip ve Apple Reklamları."],
+                    ["Site tercihi.", "Kaydedilen dil tercihini tarayıcı ayarlarından temizleyebilirsiniz."],
+                    ["Haklarınız.", "Yaşadığınız yere bağlı olarak, bir destek talebiyle ilişkili kişisel bilgilere erişme, bunları düzeltme, silme, kısıtlama veya bir kopyasını isteme ve belirli işlemlere itiraz etme veya izninizi geri çekme haklarına sahip olabilirsiniz. Uygulama sistemlerimizde size ait hiçbir kişisel veri tutmadığından, reklam verileriyle ilgili talepler yukarıdaki ayarlar kullanılarak Google'a yönlendirilmelidir. Talepler kimlik doğrulamasına ve yasal sınırlamalara tabi olabilir. Ayrıca bulunduğunuz yerdeki veri koruma kurumuna şikayette bulunma hakkınız da olabilir."]
+                ],
+                childrenTitle: "7. Çocuklar", childrenText: "Perfect Structure profesyonel bir mühendislik aracıdır ve 13 yaşın veya bulunduğunuz bölgedeki eşdeğer asgari yaşın altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi toplamıyoruz.",
+                changesTitle: "8. Bu politikadaki değişiklikler", changesText: "Perfect Structure'daki, uygulamalarımızdaki veya geçerli gerekliliklerdeki değişiklikleri yansıtmak için bu politikayı güncelleyebiliriz. Güncellenen sürümü bu sayfada yayımlar ve son güncelleme tarihini değiştiririz.",
+                contactTitle: "9. Bize ulaşın", contactText: "Gizlilikle ilgili soru veya talepleriniz için Perfect Structure'ın resmi mağaza sayfasında yer alan geliştirici destek bilgileri üzerinden BlackSea Labs ile iletişime geçin.", appStore: "Apple App Store sayfası", playStore: "Google Play sayfası"
+            }
+        };
+
+        const languageFlags = { en: "gb", de: "de", es: "es", fr: "fr", it: "it", pt: "pt", ru: "ru", tr: "tr" };
+        const navIds = ["nav-scope", "nav-information", "nav-use", "nav-sharing", "nav-retention", "nav-choices", "nav-children", "nav-changes", "nav-contact"];
+        const languageButton = document.querySelector(".selected-language");
+        const languageDropdown = document.querySelector(".language-dropdown");
+
+        function setText(id, value) {
+            document.getElementById(id).textContent = value;
+        }
+
+        function updateLanguage(lang) {
+            const selectedLang = translations[lang] ? lang : "en";
+            const t = translations[selectedLang];
+
+            document.documentElement.lang = selectedLang;
+            document.title = `${t.pageTitle} | Perfect Structure`;
+            document.querySelector('meta[name="description"]').content = t.intro;
+            setText("page-title", t.pageTitle);
+            setText("updated", t.updated);
+            setText("toc-title", t.tocTitle);
+            setText("intro", t.intro);
+            setText("scope-title", t.scopeTitle);
+            setText("scope-text", t.scopeText);
+            setText("information-title", t.informationTitle);
+            setText("use-title", t.useTitle);
+            setText("use-text", t.useText);
+            setText("sharing-title", t.sharingTitle);
+            setText("sharing-text-1", t.sharingText1);
+            setText("sharing-text-2", t.sharingText2);
+            setText("sharing-text-3", t.sharingText3);
+            setText("sharing-text-4", t.sharingText4);
+            setText("retention-title", t.retentionTitle);
+            setText("retention-text", t.retentionText);
+            setText("choices-title", t.choicesTitle);
+            setText("children-title", t.childrenTitle);
+            setText("children-text", t.childrenText);
+            setText("changes-title", t.changesTitle);
+            setText("changes-text", t.changesText);
+            setText("contact-title", t.contactTitle);
+            setText("contact-text", t.contactText);
+            setText("app-store-link", t.appStore);
+            setText("play-store-link", t.playStore);
+
+            navIds.forEach((id, index) => setText(id, t.nav[index]));
+
+            const backLabel = document.querySelector(".back-label");
+            backLabel.textContent = t.back;
+            document.getElementById("back-link").setAttribute("aria-label", t.back);
+
+            const informationList = document.getElementById("information-list");
+            informationList.replaceChildren();
+            t.informationItems.forEach(([label, description]) => {
+                const item = document.createElement("li");
+                const strong = document.createElement("strong");
+                strong.textContent = label;
+                item.append(strong, document.createTextNode(` ${description}`));
+                informationList.appendChild(item);
+            });
+
+            const choicesList = document.getElementById("choices-list");
+            choicesList.replaceChildren();
+            t.choicesItems.forEach(([label, description]) => {
+                const item = document.createElement("li");
+                const strong = document.createElement("strong");
+                strong.textContent = label;
+                item.append(strong, document.createTextNode(` ${description}`));
+                choicesList.appendChild(item);
+            });
+
+            languageButton.innerHTML = `<span class="fi fi-${languageFlags[selectedLang]}" aria-hidden="true"></span>`;
+            document.querySelectorAll("[data-lang]").forEach((button) => {
+                button.setAttribute("aria-current", button.dataset.lang === selectedLang ? "true" : "false");
+            });
+            localStorage.setItem("selectedLang", selectedLang);
+        }
+
+        languageButton.addEventListener("click", () => {
+            const willOpen = languageDropdown.hidden;
+            languageDropdown.hidden = !willOpen;
+            languageButton.setAttribute("aria-expanded", String(willOpen));
+        });
+
+        document.querySelectorAll("[data-lang]").forEach((button) => {
+            button.addEventListener("click", () => {
+                updateLanguage(button.dataset.lang);
+                languageDropdown.hidden = true;
+                languageButton.setAttribute("aria-expanded", "false");
+            });
+        });
+
+        document.addEventListener("click", (event) => {
+            if (!event.target.closest(".language-selector")) {
+                languageDropdown.hidden = true;
+                languageButton.setAttribute("aria-expanded", "false");
+            }
+        });
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+                languageDropdown.hidden = true;
+                languageButton.setAttribute("aria-expanded", "false");
+                languageButton.focus();
+            }
+        });
+
+        const savedLanguage = localStorage.getItem("selectedLang");
+        const browserLanguage = navigator.language.slice(0, 2).toLowerCase();
+        const initialLanguage = translations[savedLanguage]
+            ? savedLanguage
+            : (translations[browserLanguage] ? browserLanguage : "en");
+        updateLanguage(initialLanguage);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfect Structure — BlackSea Labs</title>
+<meta name="description" content="Perfect Structure checks reinforced concrete and composite members on your phone, with reports and drawings you can file. iOS and Android.">
+<link rel="canonical" href="https://blacksealabs.app/perfect-structure/">
+<link rel="icon" type="image/png" href="img/icon-32.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<style>
+  :root{--blue:#1f3c8a;--gold:#a8834a;--ink:#222;--muted:#5b6170;--line:#e3e6ee;--soft:#f5f7fb}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+  header{text-align:center;padding:40px 24px 8px}
+  header img{width:100%;max-width:320px;height:auto}
+  main{max-width:900px;margin:0 auto;padding:8px 24px 40px}
+  .title{display:flex;align-items:center;gap:18px;margin:24px 0 6px}
+  .title img{width:72px;height:72px;border-radius:16px;flex:none}
+  h1{margin:0;font-size:32px;color:var(--blue);line-height:1.2}
+  .for{margin:2px 0 0;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .lead{font-size:18px;color:var(--muted);margin:14px 0 22px}
+  h2{margin:40px 0 10px;font-size:21px;color:var(--blue)}
+  p,li{font-size:16px}
+  ul{padding-left:22px}
+  li{margin:4px 0}
+  .get{border:1px solid var(--line);border-radius:12px;padding:20px 22px;background:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px}
+  .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;font-size:17px}
+  .btn:hover{background:#17306f}
+  .get p{flex-basis:100%;margin:4px 0 0;font-size:15px;color:var(--muted)}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 0}
+  @media (max-width:760px){.shots{grid-template-columns:repeat(2,1fr)}}
+  figure{margin:0}
+  .shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:14px;display:block}
+  figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
+  .sheet img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+  .video{position:relative;aspect-ratio:16/9;max-width:720px;border-radius:12px;overflow:hidden;background:var(--blue);margin:8px 0 0}
+  .video button{all:unset;cursor:pointer;position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;font-size:17px;font-weight:600}
+  .video button:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+  .video .play{width:72px;height:72px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+  .video .play::after{content:"";border-style:solid;border-width:14px 0 14px 24px;border-color:transparent transparent transparent var(--blue);margin-left:6px}
+  .video small{font-weight:400;font-size:13px;opacity:.8}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .note{border-left:4px solid var(--gold);padding:10px 14px;background:#fbf7f0;margin:18px 0}
+  main a:not(.btn){color:var(--blue);font-weight:600}
+  footer{border-top:1px solid var(--line);text-align:center;padding:24px;font-size:14px;color:var(--muted)}
+  footer a{color:var(--blue)}
+</style>
+</head>
+<body>
+<header>
+  <a href="/"><img src="../logo.png" alt="BlackSea Labs — The impeccable for the exceptional" width="1200" height="325"></a>
+</header>
+<main>
+  <div class="title">
+    <img src="img/icon-192.png" alt="" width="192" height="192">
+    <div>
+      <h1>Perfect Structure</h1>
+      <div class="for">Structural member design · iOS and Android</div>
+    </div>
+  </div>
+  <p class="lead">Perfect Structure checks reinforced concrete and composite members on your phone, with reports and drawings you can file.</p>
+
+  <div class="get">
+    <a class="btn" href="https://apps.apple.com/app/id1581860758">Download on the App Store</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.app.pe.perfectengineer">Get it on Google Play</a>
+    <p>Free to try: 5 free exports from any output (PDF, CSV, DXF or member drawing). After that, PDF reports stay available with a short ad; Pro gives unlimited exports without ads.</p>
+  </div>
+
+  <div class="shots">
+    <figure><img src="img/home.jpg" alt="Perfect Structure home screen" width="540" height="1212" loading="lazy"><figcaption>Home</figcaption></figure>
+    <figure><img src="img/rc-diagram.jpg" alt="Reinforced concrete column: N–Mx interaction diagram with the applied load" width="540" height="1212" loading="lazy"><figcaption>RC column: N–M interaction diagram</figcaption></figure>
+    <figure><img src="img/composite-input.jpg" alt="Composite column input screen, AISC 360-22" width="540" height="1212" loading="lazy"><figcaption>Composite column input</figcaption></figure>
+    <figure><img src="img/composite-result.jpg" alt="Composite column result with the checks and their clauses" width="540" height="1212" loading="lazy"><figcaption>Composite column result</figcaption></figure>
+  </div>
+
+  <h2>Watch the intro</h2>
+  <div class="video" id="intro-video">
+    <button type="button" aria-label="Play the Perfect Structure intro video (loads YouTube)">
+      <span class="play" aria-hidden="true"></span>
+      Play the intro
+      <small>The video loads from YouTube when you press play.</small>
+    </button>
+  </div>
+  <script>
+    document.querySelector('#intro-video button').addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/Q5Wq2DfLg60?autoplay=1';
+      f.title = 'Perfect Structure intro video';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      this.parentNode.replaceChild(f, this);
+    });
+  </script>
+
+  <h2>Reinforced concrete</h2>
+  <ul>
+    <li>Beams and columns to ACI 318, Eurocode 2, BS 8110, SP 63.13330 and TS 500.</li>
+    <li>Rectangular, circular, hollow, T, I and box sections.</li>
+    <li>Reports as PDF, CSV and DXF.</li>
+    <li>Some inputs are deliberately refused with the reason, instead of being given a number.</li>
+  </ul>
+
+  <h2>Composite columns</h2>
+  <ul>
+    <li>Concrete-filled round and rectangular steel tubes (HSS) to ANSI/AISC 360-22, Chapter I, LRFD, in SI or US units.</li>
+    <li>Sizes picked from the AISC Shapes Database (v16.0) or typed in.</li>
+    <li>One status per load combination; each check shows the clause behind it.</li>
+    <li>Any check this version cannot complete is shown as NOT VERIFIED instead of assumed.</li>
+    <li>PDF report and a DXF drawing of the section. No internal reinforcing bars in this version.</li>
+  </ul>
+  <p class="note">Stability analysis and effective lengths, load transfer, the construction stage, steel anchors, fire and seismic design remain the engineer's, and every composite result says so.</p>
+
+  <h2>Member drawings</h2>
+  <ul>
+    <li>A3 reinforcement drawings (DXF) for every beam and column section, in mm or inches: elevation, section and bar schedule on one sheet.</li>
+    <li>Stirrups and ties are drawn with their 135° hooks.</li>
+    <li>Anchorage and laps are drawn only when you enter them; otherwise the sheet leaves them to the engineer of record.</li>
+  </ul>
+  <figure class="sheet"><img src="img/member-drawing.png" alt="A3 member drawing of a rectangular column, 500 × 800, ACI 318" width="1400" height="990" loading="lazy"><figcaption>Member drawing written by version 2.3.1: rectangular column 500 × 800, ACI 318.</figcaption></figure>
+
+  <h2>Ten languages</h2>
+  <p>English, Arabic (right to left), German, Spanish, French, Indonesian, Italian, Portuguese, Russian and Turkish.</p>
+
+  <h2>Privacy</h2>
+  <p>Calculations run on your device; the app needs no account. Read the <a href="privacy-policy/">privacy policy</a>.</p>
+</main>
+<footer><a href="/">BlackSea Labs</a> · <a href="privacy-policy/">Privacy policy</a> · Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a></footer>
+</body>
+</html>
