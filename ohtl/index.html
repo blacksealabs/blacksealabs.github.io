@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OHTL Design Studio — BlackSea Labs</title>
+<meta name="description" content="OHTL Design Studio: overhead transmission line and lattice tower design for Windows, with the load case, the input and the clause behind every figure.">
+<link rel="canonical" href="https://blacksealabs.app/ohtl/">
+<link rel="icon" type="image/png" href="img/icon-32.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<style>
+  :root{--blue:#1f3c8a;--gold:#a8834a;--ink:#222;--muted:#5b6170;--line:#e3e6ee;--soft:#f5f7fb}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+  header{text-align:center;padding:40px 24px 8px}
+  header img{width:100%;max-width:320px;height:auto}
+  main{max-width:900px;margin:0 auto;padding:8px 24px 40px}
+  .title{display:flex;align-items:center;gap:18px;margin:24px 0 6px}
+  .title img{width:72px;height:72px;flex:none}
+  h1{margin:0;font-size:32px;color:var(--blue);line-height:1.2}
+  .for{margin:2px 0 0;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .lead{font-size:18px;color:var(--muted);margin:14px 0 22px}
+  h2{margin:40px 0 10px;font-size:21px;color:var(--blue)}
+  p,li{font-size:16px}
+  ul{padding-left:22px}
+  li{margin:4px 0}
+  .get{border:1px solid var(--line);border-radius:12px;padding:18px 22px;background:var(--soft)}
+  .get strong{color:var(--blue);font-size:17px}
+  .get p{margin:4px 0 0;font-size:15px;color:var(--muted)}
+  figure{margin:20px 0 0}
+  figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+  figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
+  .main-shot{margin-top:28px}
+  .split{display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:start}
+  .split figure{margin-top:14px}
+  @media (max-width:720px){.split{grid-template-columns:1fr;gap:8px}.split figure{max-width:360px}}
+  .note{border-left:4px solid var(--gold);padding:10px 14px;background:#fbf7f0;margin:18px 0}
+  main a{color:var(--blue);font-weight:600}
+  footer{border-top:1px solid var(--line);text-align:center;padding:24px;font-size:14px;color:var(--muted)}
+  footer a{color:var(--blue)}
+</style>
+</head>
+<body>
+<header>
+  <a href="/"><img src="../logo.png" alt="BlackSea Labs — The impeccable for the exceptional" width="1200" height="325"></a>
+</header>
+<main>
+  <div class="title">
+    <img src="img/icon-192.png" alt="" width="192" height="192">
+    <div>
+      <h1>OHTL Design Studio</h1>
+      <div class="for">Overhead lines and lattice towers · Windows</div>
+    </div>
+  </div>
+  <p class="lead">From a ground profile to a checked lattice tower, with the load case, the input and the clause behind every figure.</p>
+
+  <div class="get">
+    <strong>Coming soon</strong>
+    <p>OHTL Design Studio is not yet available to download. Questions: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a></p>
+  </div>
+
+  <figure class="main-shot"><img src="img/tower.png" alt="A 41.2 m lattice tower in OHTL Design Studio, its members coloured by utilisation; the project panel reads: no failure, partially checked" width="1500" height="948"><figcaption>An example tower after analysis, members coloured by utilisation. Educational Edition, example values.</figcaption></figure>
+
+  <h2>Design the line</h2>
+  <ul>
+    <li>Import a ground profile from a CSV file and place the towers automatically or by hand.</li>
+    <li>Check every span for ground clearance, and the line for uplift, maximum span and conductor tension.</li>
+    <li>Give each crossing its own required clearance.</li>
+    <li>Pass the line's spans and loads to the tower model.</li>
+  </ul>
+  <figure><img src="img/line.png" alt="A 3.2 km ground profile with ten towers and the conductor; the panel beside it shows ground clearance, uplift and conductor tension as FAIL, with the reasons" width="1700" height="1003" loading="lazy"><figcaption>The demonstration line after automatic spotting. Three checks fail, each with its reason and a suggested fix.</figcaption></figure>
+
+  <h2>Design the tower</h2>
+  <ul>
+    <li>Start from an example or a preset, or draw the joints and members yourself.</li>
+    <li>Climatic and security load cases to IEC 60826:2017.</li>
+    <li>Member and bolted-connection checks to EN 50341-1:2001, Annex J.</li>
+    <li>Auto-size the member groups that fail.</li>
+    <li>Export a calculation report, an IFC4 model and the results as CSV.</li>
+  </ul>
+
+  <div class="split">
+    <div>
+      <h2>Checks you can read</h2>
+      <ul>
+        <li>The report prints the force, the resistance and the governing case side by side, so you can follow a check by hand.</li>
+        <li>Factors the software cannot derive are inputs you must enter. They are printed beside the results they affect.</li>
+        <li>What was not checked is named on the result. A tower with unchecked items cannot read PASS.</li>
+      </ul>
+      <p class="note">An engineering aid for preliminary work. It has not completed independent external validation, and a qualified engineer must check every result.</p>
+    </div>
+    <figure><img src="img/check-summary.png" alt="Part of a check summary: strength, slenderness and bolted connections PASS; insulator swing, flexural-torsional buckling and anchor-tower loading NOT CHECKED" width="623" height="932" loading="lazy"><figcaption>Part of the example tower's check summary.</figcaption></figure>
+  </div>
+
+  <h2>Not in this version</h2>
+  <ul>
+    <li>The conductor loads that a tension or terminal tower has to carry.</li>
+    <li>Wind at an angle to the line, and insulator sets in the sag calculation.</li>
+    <li>National annex values: you enter the ones for your project.</li>
+    <li>Foundation reinforcement and connection detailing.</li>
+    <li>LiDAR or point-cloud import, and PLS-CADD files.</li>
+  </ul>
+
+  <h2>Two editions</h2>
+  <ul>
+    <li><strong>Educational:</strong> free for education, self-training and evaluation. Reports are watermarked. Not for professional, commercial or construction use.</li>
+    <li><strong>Professional:</strong> adds stringing, foundation and staking tables, footing sizing, material take-off and cost, and the assessment of existing towers.</li>
+  </ul>
+
+  <h2>Runs on your computer</h2>
+  <p>The calculations run on your own Windows 10 or 11 PC, and your projects are not uploaded. Only the Professional Edition goes online, to activate and check its licence.</p>
+</main>
+<footer><a href="/">BlackSea Labs</a> · Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a></footer>
+</body>
+</html>
