@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strata 2D — BlackSea Labs</title>
+<meta name="description" content="Strata 2D is a 2D geotechnical finite-element application for Windows. Draw the ground, the structures and the construction sequence, and get an answer you can check.">
+<link rel="canonical" href="https://blacksealabs.app/strata2d/">
+<link rel="icon" type="image/png" href="img/icon-32.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<style>
+  :root{--blue:#1f3c8a;--gold:#a8834a;--ink:#222;--muted:#5b6170;--line:#e3e6ee;--soft:#f5f7fb}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+  header{text-align:center;padding:40px 24px 8px}
+  header img{width:100%;max-width:320px;height:auto}
+  main{max-width:900px;margin:0 auto;padding:8px 24px 40px}
+  .title{display:flex;align-items:center;gap:18px;margin:24px 0 6px}
+  .title img{width:72px;height:72px;flex:none}
+  h1{margin:0;font-size:32px;color:var(--blue);line-height:1.2}
+  .for{margin:2px 0 0;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .lead{font-size:18px;color:var(--muted);margin:14px 0 22px}
+  h2{margin:40px 0 10px;font-size:21px;color:var(--blue)}
+  p,li{font-size:16px}
+  ul{padding-left:22px}
+  li{margin:4px 0}
+  .get{border:1px solid var(--line);border-radius:12px;padding:18px 22px;background:var(--soft)}
+  .get strong{color:var(--blue);font-size:17px}
+  .get p{margin:4px 0 0;font-size:15px;color:var(--muted)}
+  figure{margin:0}
+  figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+  figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
+  .main-shot{margin:28px 0 0}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 0}
+  @media (max-width:640px){.shots{grid-template-columns:1fr}}
+  .note{border-left:4px solid var(--gold);padding:10px 14px;background:#fbf7f0;margin:18px 0}
+  main a{color:var(--blue);font-weight:600}
+  footer{border-top:1px solid var(--line);text-align:center;padding:24px;font-size:14px;color:var(--muted)}
+  footer a{color:var(--blue)}
+</style>
+</head>
+<body>
+<header>
+  <a href="/"><img src="../logo.png" alt="BlackSea Labs — The impeccable for the exceptional" width="1200" height="325"></a>
+</header>
+<main>
+  <div class="title">
+    <img src="img/icon-192.png" alt="" width="192" height="192">
+    <div>
+      <h1>Strata 2D</h1>
+      <div class="for">Geotechnical finite elements · Windows</div>
+    </div>
+  </div>
+  <p class="lead">Draw the ground, the structures and the construction sequence, and get an answer you can check.</p>
+
+  <div class="get">
+    <strong>Coming soon</strong>
+    <p>Strata 2D is in technical preview and is not yet available to download. Questions: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a></p>
+  </div>
+
+  <figure class="main-shot"><img src="img/footing-settlement.png" alt="Strata 2D showing the displacement under a 6 m strip footing loaded with 180 kPa on four soil layers, with the maximum settlement and the force balance" width="1366" height="768"><figcaption>Strip footing on layered ground: displacement, settlement and force balance. Movement exaggerated 35 times.</figcaption></figure>
+
+  <div class="shots">
+    <figure><img src="img/staged-excavation.png" alt="Displacement around an 8 m deep excavation between two diaphragm walls, one held by an anchor" width="730" height="372" loading="lazy"><figcaption>Excavation between diaphragm walls. Movement exaggerated 43 times.</figcaption></figure>
+    <figure><img src="img/pile-group.png" alt="Displacement around four piles under a loaded raft" width="730" height="372" loading="lazy"><figcaption>Piles under a raft. Movement exaggerated 172 times.</figcaption></figure>
+    <figure><img src="img/stress-contours.png" alt="Vertical stress contours under a strip load on Mohr–Coulomb soil" width="730" height="372" loading="lazy"><figcaption>Vertical stress under a strip load, Mohr–Coulomb soil. Movement exaggerated 67 times.</figcaption></figure>
+  </div>
+
+  <h2>What you can model</h2>
+  <ul>
+    <li>Footings and rafts on layered linear-elastic or Mohr–Coulomb ground.</li>
+    <li>Excavations built in stages, retaining walls, anchors, piles and tunnel linings, on linear-elastic ground.</li>
+    <li>Groundwater: a water table, unsaturated soil, and confined steady-state seepage with cut-off walls.</li>
+  </ul>
+
+  <h2>What you get</h2>
+  <ul>
+    <li>Displacement, stress, pore pressure and strain, drawn on the model for each stage.</li>
+    <li>Bending moment and deflection of walls, and the forces in the other members.</li>
+    <li>An analysis report, member forces as CSV, and the movement as a GIF or video.</li>
+  </ul>
+
+  <h2>Checks you can read</h2>
+  <ul>
+    <li>Every result shows its force balance: the reactions against the applied loads and self weight.</li>
+    <li>Every capability is marked as qualified or provisional, with the evidence for it. Qualified means checked against an exact solution or an independent implementation.</li>
+    <li>What has not been checked well enough is refused with the reason, or marked provisional. Staged construction, anchors, piles and tunnel linings are provisional today.</li>
+    <li>In the verification case for bearing capacity, a strip footing on weightless Mohr–Coulomb soil, the computed collapse load lies between 0.975 and 1.083 times Prandtl's closed-form value.</li>
+  </ul>
+  <p class="note">Technical preview, not for design use. Results have been checked against theory, not against site measurements, and need independent checking by a qualified engineer.</p>
+
+  <h2>Not in this version</h2>
+  <p>Mohr–Coulomb ground with excavations, walls, piles, anchors or tunnels; slip between soil and structure; the Hardening Soil model; consolidation over time; strength-reduction safety factors.</p>
+
+  <h2>Runs on your computer</h2>
+  <p>The analysis runs on your own Windows PC. Your models are not uploaded.</p>
+</main>
+<footer><a href="/">BlackSea Labs</a> · Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a><br>This product includes Kratos Multi-Physics technology.</footer>
+</body>
+</html>
