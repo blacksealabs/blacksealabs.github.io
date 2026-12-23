@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlackSea ReBar LISP — BlackSea Labs</title>
+<meta name="description" content="BlackSea ReBar LISP draws reinforcement for beams, columns, walls and slabs in GStarCAD to GOST practice, and builds the bar schedule from the drawing.">
+<link rel="canonical" href="https://blacksealabs.app/blacksea/">
+<link rel="icon" type="image/png" href="img/icon-32.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<style>
+  :root{--blue:#1f3c8a;--gold:#a8834a;--ink:#222;--muted:#5b6170;--line:#e3e6ee;--soft:#f5f7fb}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+  header{text-align:center;padding:40px 24px 8px}
+  header img{width:100%;max-width:320px;height:auto}
+  main{max-width:900px;margin:0 auto;padding:8px 24px 40px}
+  .title{display:flex;align-items:center;gap:18px;margin:24px 0 6px}
+  .title img{width:72px;height:72px;flex:none}
+  h1{margin:0;font-size:32px;color:var(--blue);line-height:1.2}
+  .for{margin:2px 0 0;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  .lead{font-size:18px;color:var(--muted);margin:14px 0 22px}
+  h2{margin:40px 0 10px;font-size:21px;color:var(--blue)}
+  p,li{font-size:16px}
+  ul{padding-left:22px}
+  li{margin:4px 0}
+  .get{border:1px solid var(--line);border-radius:12px;padding:20px 22px;background:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px}
+  .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;font-size:17px}
+  .btn:hover{background:#17306f}
+  .get p{flex-basis:100%;margin:4px 0 0;font-size:15px;color:var(--muted)}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0 0}
+  @media (max-width:760px){.shots{grid-template-columns:repeat(2,1fr)}}
+  figure{margin:0}
+  .shots img{aspect-ratio:3/4;object-fit:contain;background:#fff;padding:10px}
+  .sheet{margin:24px 0 0}
+  .sheet img{padding:10px;background:#fff}
+  .soon{font-weight:600;color:var(--blue);font-size:17px}
+  code{font-family:Consolas,"Cascadia Mono",monospace;font-size:.92em;background:var(--soft);padding:1px 5px;border-radius:4px}
+  .shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:14px;display:block}
+  figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
+  .sheet img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+  .note{border-left:4px solid var(--gold);padding:10px 14px;background:#fbf7f0;margin:18px 0}
+  main a:not(.btn){color:var(--blue);font-weight:600}
+  footer{border-top:1px solid var(--line);text-align:center;padding:24px;font-size:14px;color:var(--muted)}
+  footer a{color:var(--blue)}
+</style>
+</head>
+<body>
+<header>
+  <a href="/"><img src="../logo.png" alt="BlackSea Labs — The impeccable for the exceptional" width="1200" height="325"></a>
+</header>
+<main>
+  <div class="title">
+    <img src="img/icon-192.png" alt="" width="192" height="192">
+    <div>
+      <h1>BlackSea ReBar LISP</h1>
+      <div class="for">Reinforcement detailing · GStarCAD for Windows</div>
+    </div>
+  </div>
+  <p class="lead">Describe the beam, column, wall or slab once. BlackSea ReBar LISP draws its reinforcement in GStarCAD, marks every bar and builds the schedule from the drawing.</p>
+
+  <div class="get">
+    <span class="soon">Free technical preview coming soon</span>
+    <p>Version 2.0 preview, for GStarCAD on Windows. The download will be on this page.</p>
+  </div>
+
+  <figure class="sheet"><img src="img/beam.png" alt="First span of a beam: elevation with stirrups, bar marks and dimensions, and the bars drawn out below" width="1795" height="676"><figcaption>One span of a beam, drawn by the program from its built-in sample.</figcaption></figure>
+
+  <h2>What it draws</h2>
+  <ul>
+    <li><strong>Beams:</strong> several spans, stirrup zones, side bars, extra and varying bars, incoming beams, T and L sections, with cross-sections beside the elevation.</li>
+    <li><strong>Columns:</strong> rectangular and round, over several storeys, with ties or a spiral, laps and a section for each storey.</li>
+    <li><strong>Walls:</strong> vertical and horizontal bars, edge U-bars, pins, elevation and section.</li>
+    <li><strong>Slabs:</strong> bottom and top plans, mats, added zones, openings with trim bars, capitals, edge U-bars and L-shaped outlines.</li>
+  </ul>
+
+  <div class="shots">
+    <figure><img src="img/column.png" alt="Rectangular column over three storeys with its cross-sections" width="1039" height="1385" loading="lazy"><figcaption>Rectangular column</figcaption></figure>
+    <figure><img src="img/round.png" alt="Round column with a spiral and its cross-sections" width="1039" height="1385" loading="lazy"><figcaption>Round column with a spiral</figcaption></figure>
+    <figure><img src="img/wall.png" alt="Wall elevation with bar marks and dimensions" width="1039" height="1385" loading="lazy"><figcaption>Wall</figcaption></figure>
+  </div>
+
+  <figure class="sheet"><img src="img/slab.png" alt="Part of a slab reinforcement plan: a capital, an opening with trim bars and added bars" width="1795" height="644" loading="lazy"><figcaption>Part of a slab plan: a capital, an opening with its trim bars, and added bars.</figcaption></figure>
+
+  <h2>The schedule comes from the drawing</h2>
+  <ul>
+    <li>Every bar carries a mark with its shape, diameter, steel class, length and count. The schedule is read from these marks, never typed.</li>
+    <li>The GOST tables are drawn on the sheet: the bar specification with a sketch of each bar, and the steel statement.</li>
+    <li>The same schedule is written to an Excel file.</li>
+    <li>If one bar cannot be scheduled, you get the reason and no figure at all.</li>
+    <li>Change an element, redraw it in place and run the schedule again.</li>
+  </ul>
+  <figure class="sheet"><img src="img/tables.png" alt="GOST bar specification and steel statement drawn by the program" width="1795" height="1195" loading="lazy"><figcaption>Part of the tables the program draws on the sheet.</figcaption></figure>
+
+  <h2>What the preview does not do</h2>
+  <ul>
+    <li><strong>GStarCAD only.</strong> It is tested on GStarCAD 2022. AutoCAD is not supported yet.</li>
+    <li><strong>GOST practice only.</strong> Drawings and tables are in Russian; the commands are in English. The manual comes in English, Russian and Turkish.</li>
+    <li><strong>It is not a design program.</strong> You enter the bars; it draws and counts them.</li>
+    <li><strong>Some values are provisional</strong>, such as the lap allowance of slab mats. The commands mark each one <code>PROVISIONAL</code>.</li>
+    <li><strong>Its schedule has not yet been compared with another scheduling program.</strong> We check it with a second, separately written reader of the same drawing.</li>
+  </ul>
+  <p class="note">A free technical preview, without warranty. A qualified engineer must independently verify every drawing and schedule before anything is issued or built.</p>
+
+  <h2>Privacy</h2>
+  <p>The program runs on your computer, needs no account and sends nothing to us.</p>
+</main>
+<footer><a href="/">BlackSea Labs</a> · Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a></footer>
+</body>
+</html>
