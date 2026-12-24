@@ -30,9 +30,18 @@
   figure{margin:0}
   figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
   figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
+  .btn{display:inline-block;background:var(--blue);color:#fff!important;text-decoration:none;padding:11px 20px;border-radius:8px;font-size:16px;margin:12px 0 4px}
+  .btn:hover,.btn:focus{background:#162c68}
+  .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0 0}
+  .proof div{border-top:3px solid var(--gold);padding:10px 0 0}
+  .proof b{display:block;color:var(--blue);font-size:19px;line-height:1.3}
+  .proof span{font-size:14px;color:var(--muted)}
+  table{border-collapse:collapse;width:100%;margin:12px 0 0}
+  th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:9px 12px 9px 0;font-size:15px}
+  th{color:var(--blue);white-space:nowrap}
   .main-shot{margin:28px 0 0}
   .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 0}
-  @media (max-width:640px){.shots{grid-template-columns:1fr}}
+  @media (max-width:640px){.shots,.proof{grid-template-columns:1fr}}
   .note{border-left:4px solid var(--gold);padding:10px 14px;background:#fbf7f0;margin:18px 0}
   main a{color:var(--blue);font-weight:600}
   footer{border-top:1px solid var(--line);text-align:center;padding:24px;font-size:14px;color:var(--muted)}
@@ -51,28 +60,28 @@
       <div class="for">Geotechnical finite elements · Windows</div>
     </div>
   </div>
-  <p class="lead">Draw the ground, the structures and the construction sequence, and get an answer you can check.</p>
+  <p class="lead">Analyse footings, rafts, excavations and retaining walls on your own computer, with results you can trace and a report that shows its checks.</p>
 
   <div class="get">
-    <strong>Coming soon</strong>
-    <p>Strata 2D is in technical preview and is not yet available to download. Questions: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a></p>
+    <strong>Technical preview</strong>
+    <p>Strata 2D is not yet available to download. If you design foundations or excavations and would like to compare it with your present software, write to us.</p>
+    <a class="btn" href="mailto:support@blacksealabs.app?subject=Strata%202D%20technical%20preview">Register your interest</a>
     <p><a href="Strata2D-Product-Sheet.pdf">Product sheet (PDF, 2 pages)</a></p>
   </div>
 
   <figure class="main-shot"><img src="img/footing-settlement.png" alt="Strata 2D showing the displacement under a 6 m strip footing loaded with 180 kPa on four soil layers, with the maximum settlement and the force balance" width="1366" height="768"><figcaption>Strip footing on layered ground: displacement, settlement and force balance. Movement exaggerated 35 times.</figcaption></figure>
+
+  <div class="proof">
+    <div><b>0.975 to 1.083</b><span>times Prandtl's closed-form value: the computed collapse load of a strip footing on weightless Mohr–Coulomb soil.</span></div>
+    <div><b>Force balance on every result</b><span>The reactions against the applied loads and self weight.</span></div>
+    <div><b>Your models stay with you</b><span>The analysis runs on your own Windows PC. They are not uploaded.</span></div>
+  </div>
 
   <div class="shots">
     <figure><img src="img/staged-excavation.png" alt="Displacement around an 8 m deep excavation between two diaphragm walls, one held by an anchor" width="730" height="372" loading="lazy"><figcaption>Excavation between diaphragm walls. Movement exaggerated 43 times.</figcaption></figure>
     <figure><img src="img/pile-group.png" alt="Displacement around four piles under a loaded raft" width="730" height="372" loading="lazy"><figcaption>Piles under a raft. Movement exaggerated 172 times.</figcaption></figure>
     <figure><img src="img/stress-contours.png" alt="Vertical stress contours under a strip load on Mohr–Coulomb soil" width="730" height="372" loading="lazy"><figcaption>Vertical stress under a strip load, Mohr–Coulomb soil. Movement exaggerated 67 times.</figcaption></figure>
   </div>
-
-  <h2>What you can model</h2>
-  <ul>
-    <li>Footings and rafts on layered linear-elastic or Mohr–Coulomb ground.</li>
-    <li>Excavations built in stages, retaining walls, anchors, piles and tunnel linings, on linear-elastic ground.</li>
-    <li>Groundwater: a water table, unsaturated soil, and confined steady-state seepage with cut-off walls.</li>
-  </ul>
 
   <h2>What you get</h2>
   <ul>
@@ -81,20 +90,15 @@
     <li>An analysis report, member forces as CSV, and the movement as a GIF or video.</li>
   </ul>
 
-  <h2>Checks you can read</h2>
-  <ul>
-    <li>Every result shows its force balance: the reactions against the applied loads and self weight.</li>
-    <li>Every capability is marked as qualified or provisional, with the evidence for it. Qualified means checked against an exact solution or an independent implementation.</li>
-    <li>What has not been checked well enough is refused with the reason, or marked provisional. Staged construction, anchors, piles and tunnel linings are provisional today.</li>
-    <li>In the verification case for bearing capacity, a strip footing on weightless Mohr–Coulomb soil, the computed collapse load lies between 0.975 and 1.083 times Prandtl's closed-form value.</li>
-  </ul>
+  <h2>What it covers today</h2>
+  <p>Every capability carries its status in the program, with the evidence for it.</p>
+  <table>
+    <tr><th scope="row">Qualified</th><td>Footings and rafts. Retaining walls on linear-elastic ground. Linear-elastic and Mohr–Coulomb soil. Distributed, point and horizontal loads, and prescribed displacement. A water table, unsaturated soil, and confined steady-state seepage with cut-off walls.</td></tr>
+    <tr><th scope="row">Provisional</th><td>Staged construction, anchors, piles and tunnel linings, on linear-elastic ground.</td></tr>
+    <tr><th scope="row">Not in this version</th><td>Mohr–Coulomb ground with excavations, walls, piles, anchors or tunnels. Slip between soil and structure. The Hardening Soil model. Consolidation over time. Strength-reduction safety factors.</td></tr>
+  </table>
+  <p>Qualified means checked against an exact solution or an independent implementation. The program refuses what has not been checked well enough, or marks it provisional, and gives the reason.</p>
   <p class="note">Technical preview, not for design use. Results have been checked against theory, not against site measurements, and need independent checking by a qualified engineer.</p>
-
-  <h2>Not in this version</h2>
-  <p>Mohr–Coulomb ground with excavations, walls, piles, anchors or tunnels; slip between soil and structure; the Hardening Soil model; consolidation over time; strength-reduction safety factors.</p>
-
-  <h2>Runs on your computer</h2>
-  <p>The analysis runs on your own Windows PC. Your models are not uploaded.</p>
 </main>
 <footer><a href="/">BlackSea Labs</a> · Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a><br>This product includes Kratos Multi-Physics technology.</footer>
 </body>
