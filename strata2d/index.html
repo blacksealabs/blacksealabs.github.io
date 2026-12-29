@@ -28,7 +28,7 @@
   .get strong{color:var(--blue);font-size:17px}
   .get p{margin:4px 0 0;font-size:15px;color:var(--muted)}
   figure{margin:0}
-  figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+  figure img,figure video{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
   figcaption{font-size:13px;color:var(--muted);margin-top:6px;text-align:center}
   .btn{display:inline-block;background:var(--blue);color:#fff!important;text-decoration:none;padding:11px 20px;border-radius:8px;font-size:16px;margin:12px 0 4px}
   .btn:hover,.btn:focus{background:#162c68}
@@ -69,13 +69,15 @@
     <p><a href="Strata2D-Product-Sheet.pdf">Product sheet (PDF, 2 pages)</a></p>
   </div>
 
-  <figure class="main-shot"><img src="img/footing-settlement.png" alt="Strata 2D showing the displacement under a 6 m strip footing loaded with 180 kPa on four soil layers, with the maximum settlement and the force balance" width="1366" height="768"><figcaption>Strip footing on layered ground: displacement, settlement and force balance. Movement exaggerated 35 times.</figcaption></figure>
+  <figure class="main-shot"><video id="film" autoplay muted loop playsinline preload="metadata" poster="img/staged-excavation-film-poster.jpg" width="960" height="666" aria-label="Film of a staged analysis: two diaphragm walls and an anchor are installed, the ground between them is excavated to 8 m, and a 60 kPa surcharge is applied beside the excavation; the ground and the walls move at each stage"><source src="img/staged-excavation-film.mp4" type="video/mp4"></video><figcaption>A staged excavation below the water table, filmed by the program itself: walls and anchor, excavation to 8 m, then a 60 kPa surcharge. Colour is displacement. The frames between solved stages are marked as animation. Movement exaggerated 17 times.</figcaption></figure>
 
   <div class="proof">
     <div><b>0.975 to 1.083</b><span>times Prandtl's closed-form value: the computed collapse load of a strip footing on weightless Mohr–Coulomb soil.</span></div>
     <div><b>Force balance on every result</b><span>The reactions against the applied loads and self weight.</span></div>
     <div><b>Your models stay with you</b><span>The analysis runs on your own Windows PC. They are not uploaded.</span></div>
   </div>
+
+  <figure class="main-shot" style="margin-top:20px"><img src="img/footing-settlement.png" alt="Strata 2D showing the displacement under a 6 m strip footing loaded with 180 kPa on four soil layers, with the maximum settlement and the force balance" width="1366" height="768"><figcaption>Strip footing on layered ground: displacement, settlement and force balance. Movement exaggerated 35 times.</figcaption></figure>
 
   <div class="shots">
     <figure><img src="img/staged-excavation.png" alt="Displacement around an 8 m deep excavation between two diaphragm walls, one held by an anchor" width="730" height="372" loading="lazy"><figcaption>Excavation between diaphragm walls. Movement exaggerated 43 times.</figcaption></figure>
@@ -101,5 +103,6 @@
   <p class="note">Technical preview, not for design use. Results have been checked against theory, not against site measurements, and need independent checking by a qualified engineer.</p>
 </main>
 <footer><a href="/">BlackSea Labs</a> · Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a><br>This product includes Kratos Multi-Physics technology.</footer>
+<script>(function(){var v=document.getElementById("film");if(v&&window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();v.controls=true}})();</script>
 </body>
 </html>
