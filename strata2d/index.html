@@ -40,6 +40,31 @@
   th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:9px 12px 9px 0;font-size:15px}
   th{color:var(--blue);white-space:nowrap}
   .main-shot{margin:28px 0 0}
+  .ground{position:relative;aspect-ratio:16/10;min-height:340px;border-radius:12px;overflow:hidden;background:radial-gradient(120% 90% at 50% 35%,#1b2f55 0%,#0d1a33 55%,#081126 100%);color:#e9eefb}
+  .ground canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y;border:0;border-radius:0}
+  .ground canvas:active{cursor:grabbing}
+  .ground video{display:none;border:0;border-radius:0;width:100%;height:100%;object-fit:contain}
+  .ground.nogl canvas,.ground.nogl .g-top,.ground.nogl .g-hint,.ground.nogl .g-read,.ground.nogl .g-bar{display:none}
+  .ground.nogl video{display:block}
+  .g-top{position:absolute;left:18px;top:14px;right:18px;pointer-events:none}
+  .g-top b{display:block;font-size:20px;letter-spacing:.01em}
+  .g-top span{font-size:14.5px;color:#b9c6e4}
+  .g-hint{position:absolute;right:16px;top:16px;font-size:12.5px;color:#8fa1c9;pointer-events:none}
+  .g-read{position:absolute;left:18px;right:18px;bottom:56px;font-size:14px;color:#b9c6e4;pointer-events:none;font-variant-numeric:tabular-nums}
+  .g-read b{color:#ffe34a;font-weight:600}
+  #gProbe{min-height:1.5em;color:#e9eefb}
+  .g-bar{position:absolute;left:14px;right:14px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px}
+  .g-bar button{font:inherit;font-size:13px;color:#dfe7fa;background:#ffffff14;border:1px solid #ffffff2e;border-radius:999px;padding:5px 13px;cursor:pointer}
+  .g-bar button:hover,.g-bar button:focus-visible{background:#ffffff2b}
+  .g-bar button[aria-pressed="true"]{background:#ffe34a;border-color:#ffe34a;color:#0d1a33;font-weight:600}
+  .g-bar .g-play{margin-left:auto}
+  .g-bar .g-play[aria-pressed="true"]{background:#ffffff14;border-color:#ffffff2e;color:#dfe7fa;font-weight:400}
+  .g-dot{position:absolute;display:none;width:14px;height:14px;margin:-7px 0 0 -7px;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 2px #0d1a3388;pointer-events:none}
+  .g-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px;font-size:13px;color:var(--muted);margin-top:10px}
+  .g-legend span{white-space:nowrap}
+  .g-legend i{height:7px;flex:0 0 150px;border-radius:4px;background:linear-gradient(90deg,#264085,#2973b8 25%,#21ada1 50%,#85d65c 75%,#ffe34a)}
+  .g-legend .g-ex{margin-left:auto}
+  @media (max-width:640px){.ground{aspect-ratio:4/5}.g-hint{display:none}.g-top b{font-size:17px}.g-read{font-size:12.5px;bottom:88px}.g-legend i{flex-basis:110px}}
   .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 0}
   @media (max-width:640px){.shots,.proof{grid-template-columns:1fr}}
   .note{border-left:4px solid var(--gold);padding:10px 14px;background:#fbf7f0;margin:18px 0}
@@ -69,7 +94,21 @@
     <p><a href="Strata2D-Product-Sheet.pdf">Product sheet (PDF, 2 pages)</a></p>
   </div>
 
-  <figure class="main-shot"><video id="film" autoplay muted loop playsinline preload="metadata" poster="img/staged-excavation-film-poster.jpg" width="960" height="666" aria-label="Film of a staged analysis: two diaphragm walls and an anchor are installed, the ground between them is excavated to 8 m, and a 60 kPa surcharge is applied beside the excavation; the ground and the walls move at each stage"><source src="img/staged-excavation-film.mp4" type="video/mp4"></video><figcaption>A staged excavation below the water table, filmed by the program itself: walls and anchor, excavation to 8 m, then a 60 kPa surcharge. Colour is displacement. The frames between solved stages are marked as animation. Movement exaggerated 17 times.</figcaption></figure>
+  <figure class="main-shot">
+    <div class="ground" id="ground">
+      <canvas role="img" aria-label="A staged excavation drawn from the program's results and turning slowly: five soil layers, a mesh of 3,252 elements, two diaphragm walls and an anchor, the ground between the walls excavated to 8 m, and a 60 kPa surcharge beside it. The ground is coloured by how far it moves, up to 18.4 mm."></canvas>
+      <video muted playsinline preload="none" poster="img/staged-excavation-film-poster.jpg" width="960" height="666"><source src="img/staged-excavation-film.mp4" type="video/mp4"></video>
+      <div class="g-top"><b id="gTitle"></b><span id="gSub"></span></div>
+      <div class="g-hint">Drag to turn · point at the ground to read it</div>
+      <i class="g-dot" id="gDot"></i>
+      <div class="g-read"><div id="gNum" aria-live="polite"></div><div id="gProbe"></div></div>
+      <div class="g-bar">
+        <button type="button" data-go="ground">Ground</button><button type="button" data-go="mesh">Mesh</button><button type="button" data-go="1">Stage 1</button><button type="button" data-go="2">Stage 2</button><button type="button" data-go="3">Stage 3</button><button type="button" id="gPlay" class="g-play">Pause</button>
+      </div>
+    </div>
+    <div class="g-legend"><span>Movement 0</span><i></i><span>18.4 mm</span><span class="g-ex">drawn 60 times larger</span></div>
+    <figcaption>The program's Staged Excavation demonstration, drawn here from the results it computed: walls and anchor, excavation to 8 m, then a 60 kPa surcharge. Strata 2D analyses the section; the length along the wall is added for the picture, and the motion between solved stages is animation.</figcaption>
+  </figure>
 
   <div class="proof">
     <div><b>0.975 to 1.083</b><span>times Prandtl's closed-form value: the computed collapse load of a strip footing on weightless Mohr–Coulomb soil.</span></div>
@@ -103,6 +142,7 @@
   <p class="note">Technical preview, not for design use. Results have been checked against theory, not against site measurements, and need independent checking by a qualified engineer.</p>
 </main>
 <footer><a href="/">BlackSea Labs</a> · Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a><br>This product includes Kratos Multi-Physics technology.</footer>
-<script>(function(){var v=document.getElementById("film");if(v&&window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();v.controls=true}})();</script>
+<script src="ground-model.js"></script>
+<script src="ground-view.js"></script>
 </body>
 </html>
