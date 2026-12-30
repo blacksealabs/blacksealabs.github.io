@@ -41,6 +41,32 @@
   .sheet img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
   .note{border-left:4px solid var(--gold);padding:10px 14px;background:#fbf7f0;margin:18px 0}
   main a:not(.btn){color:var(--blue);font-weight:600}
+  .cage{position:relative;aspect-ratio:16/10.5;min-height:380px;margin:28px 0 0;border-radius:14px;overflow:hidden;background:radial-gradient(110% 90% at 52% 42%,#1c3056 0%,#0d1a33 55%,#070f20 100%);color:#e9eefb}
+  .cage canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+  .cage canvas:active{cursor:grabbing}
+  .cage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .cage.live>img,.cage:not(.live)>:not(img){display:none}
+  .cage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#0b1730e6 0,#0b173000 22%,#08102200 62%,#081022f0 100%)}
+  .c-top,.c-foot,#cTag{z-index:1}
+  .c-foot{position:absolute;left:16px;right:16px;bottom:16px;pointer-events:none}
+  .c-top{position:absolute;left:20px;top:16px;pointer-events:none}
+  .c-top b{display:block;font-size:20px;line-height:1.25}
+  .c-top span{font-size:14.5px;color:#b9c6e2}
+  .c-read{margin:0 4px 11px;font-size:14.5px;font-variant-numeric:tabular-nums}
+  .c-read b{display:block;font-size:16px;color:#ffd98a}
+  .c-read span{color:#dbe4f8}
+  .c-bar{display:flex;flex-wrap:wrap;gap:6px;pointer-events:auto}
+  .c-bar i{flex:1 1 0}
+  .c-bar button{font:inherit;font-size:13px;color:#dfe7fa;background:#ffffff14;border:1px solid #ffffff2e;border-radius:999px;padding:5px 13px;cursor:pointer}
+  .c-bar button:hover,.c-bar button:focus-visible{background:#ffffff2b}
+  .c-bar button[aria-pressed="true"]{background:#e3b45c;border-color:#e3b45c;color:#101a30;font-weight:600}
+  .c-bar button[data-step][aria-pressed="true"]{background:#ffffff33;border-color:#ffffff8c;color:#fff}
+  #cTag{position:absolute;inset:0;pointer-events:none;visibility:hidden}
+  #cTag svg{position:absolute;inset:0;width:100%;height:100%}
+  #cTag line{stroke:#ffd98a;stroke-width:1.3}
+  #cTag b{position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;border:1.5px solid #ffd98a;background:#0d1a33d9;color:#ffd98a;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:600}
+  .c-note{font-size:13.5px;color:var(--muted);margin:9px 0 0}
+  @media (max-width:640px){.cage{aspect-ratio:4/5.6}.c-top b{font-size:17px}.c-foot{left:12px;right:12px;bottom:12px}.c-read{font-size:13.5px}.c-bar i{flex-basis:100%;height:0}.c-bar button{padding:7px 12px}.c-bar button span{display:none}}
   footer{border-top:1px solid var(--line);text-align:center;padding:24px;font-size:14px;color:var(--muted)}
   footer a{color:var(--blue)}
 </style>
@@ -65,6 +91,22 @@
     <p>Want to know when it is ready? <a href="mailto:support@blacksealabs.app?subject=BlackSea%20ReBar%20LISP%20preview">Write to us</a> and we will tell you.</p>
     <p><a href="BlackSea-ReBar-LISP-sample-drawings.pdf">Sample drawings (PDF, 5 sheets, 1.6 MB)</a></p>
   </div>
+
+  <section aria-label="From the sheet to the bars">
+    <div class="cage" id="cage">
+      <canvas role="img" aria-label="Four samples in turn: a rectangular column, a round column with a spiral, a beam over two spans and a wall. Each starts as the sheet the program draws; its bars lift off the sheet into the full reinforcement cage, each mark is shown with its schedule row, and the concrete rises round the bars."></canvas>
+      <img src="img/cage.jpg" alt="The reinforcement cage of a beam in 3D in front of its flat sheet: stirrups with hooks and the long bars, ribbed steel">
+      <div id="cTag" aria-hidden="true"><svg><line/></svg><b></b></div>
+      <div class="c-top"><b id="cTitle"></b><span id="cSub"></span></div>
+      <div class="c-foot">
+      <div class="c-read" id="cRead"></div>
+      <div class="c-bar">
+        <button type="button" data-what="column">Column</button><button type="button" data-what="round">Round<span> column</span></button><button type="button" data-what="beam">Beam</button><button type="button" data-what="wall">Wall</button><i></i><button type="button" data-step="sheet">Sheet</button><button type="button" data-step="bars">Bars</button><button type="button" data-step="concrete">Concrete</button><button type="button" id="cPlay">Pause</button>
+      </div>
+      </div>
+    </div>
+    <p class="c-note">Samples built into the program: every bar shown is a bar counted in the schedule. BlackSea ReBar LISP draws flat sheets in GStarCAD. The 3D view is made for this page, with bends and laps simplified.</p>
+  </section>
 
   <figure class="sheet"><img src="img/beam.png" alt="First span of a beam: elevation with stirrups, bar marks and dimensions, and the bars drawn out below" width="1795" height="809"><figcaption>One span of a beam, drawn by the program from its built-in sample.</figcaption></figure>
 
@@ -109,5 +151,7 @@
   <p>The program runs on your computer, needs no account and sends nothing to us. If you write to us, we use your address only to answer you and to tell you when the preview is ready.</p>
 </main>
 <footer><a href="/">BlackSea Labs</a> · Contact: <a href="mailto:support@blacksealabs.app">support@blacksealabs.app</a></footer>
+<script src="cage/model.js"></script>
+<script src="cage/view.js"></script>
 </body>
 </html>
