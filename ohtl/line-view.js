@@ -98,14 +98,15 @@
     ctx.textAlign = 'center'; ctx.fillStyle = 'rgba(169,183,204,.50)';
     for (var c = 0; c <= X1; c += 1000) ctx.fillText(c ? c / 1000 + ' km' : '0', Math.max(sx(c), pad.l + 4), H - 10);
 
-    // towers, rising one after another, and their names where there is room
-    var lastLabel = -99;
+    // towers, rising one after another, and their names; two names that would touch move apart
+    var at = T.map(function (t) { return sx(t.x); }), lastLabel = -99;
+    for (i = 1; i < at.length; i++) { x = 19 - (at[i] - at[i - 1]); if (x > 0) { at[i - 1] -= x / 2; at[i] += x / 2; } }
     for (i = 0; i < T.length; i++) {
       tower(T[i], ease(clamp(kt * 1.8 - i / T.length * .8)), pick === i || pick === i - 1);
-      x = sx(T[i].x);
-      if (kt >= 1 && x - lastLabel > 24) {
+      x = at[i];
+      if (kt >= 1 && x - lastLabel > 18) {
         ctx.fillStyle = (pick === i || pick === i - 1) ? 'rgba(233,238,246,.95)' : 'rgba(169,183,204,.70)';
-        ctx.fillText(T[i].n, x, sy(T[i].g) + 13); lastLabel = x;
+        ctx.fillText(T[i].n, x, sy(lerp(P, X0 + (x - pad.l) / (W - pad.l - pad.r) * (X1 - X0))) + 13); lastLabel = x;
       }
     }
 
