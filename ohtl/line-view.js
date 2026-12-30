@@ -102,10 +102,11 @@
     var at = T.map(function (t) { return sx(t.x); }), lastLabel = -99;
     for (i = 1; i < at.length; i++) { x = 19 - (at[i] - at[i - 1]); if (x > 0) { at[i - 1] -= x / 2; at[i] += x / 2; } }
     for (i = 0; i < T.length; i++) {
-      tower(T[i], ease(clamp(kt * 1.8 - i / T.length * .8)), pick === i || pick === i - 1);
+      var hot = pick >= 0 && (pick === i || pick === i - 1);   // an end of the span pointed at
+      tower(T[i], ease(clamp(kt * 1.8 - i / T.length * .8)), hot);
       x = at[i];
       if (kt >= 1 && x - lastLabel > 18) {
-        ctx.fillStyle = (pick === i || pick === i - 1) ? 'rgba(233,238,246,.95)' : 'rgba(169,183,204,.70)';
+        ctx.fillStyle = hot ? 'rgba(233,238,246,.95)' : 'rgba(169,183,204,.70)';
         ctx.fillText(T[i].n, x, sy(lerp(P, X0 + (x - pad.l) / (W - pad.l - pad.r) * (X1 - X0))) + 13); lastLabel = x;
       }
     }
